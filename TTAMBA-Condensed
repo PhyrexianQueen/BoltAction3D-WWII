@@ -4171,7 +4171,41 @@
 				]
 			},
 			{
+				"name": "NCO Assault Rifles",
+				"specialRules": ["Assault","Tough Fighters"],
+				"range": 18,
+				"shots": 2,
+				"pen": 0,
+				"adjustlocalQuantities": [
+					{
+						"key": "primary",
+						"quantity": -1
+					},
+					{
+						"property": "NCO Assault Rifle",
+						"quantity": 1
+					}
+				]
+			},
+			{
 				"name": "Assault Rifle",
+				"specialRules": ["Assault","Tough Fighters"],
+				"range": 18,
+				"shots": 2,
+				"pen": 0,
+				"adjustlocalQuantities": [
+					{
+						"key": "primary",
+						"quantity": -1
+					},
+					{
+						"property": "Assault Rifle         ",
+						"quantity": 1
+					}
+				]
+			},
+			{
+				"name": "Assault Rifles",
 				"specialRules": ["Assault","Tough Fighters"],
 				"range": 18,
 				"shots": 2,
