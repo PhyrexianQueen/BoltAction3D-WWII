@@ -426,7 +426,18 @@
 				]
 			},
 			{
-				"name": "France",
+				"name": "Vichy France",
+				"alignment": "Axis"
+			},
+			{
+				"name": "Third Republic French ARmy",
+				"alignment": "Allies",
+				"additionalRules": [
+					"Colmater - May select a signle unit per platoon to be a Mobile Reserve. Instead of a -1 to their Order Test when trying to come on the board from Reserves, gain a +1 to their Order Test. When this unit is outflanking, does not have to pick a table side before hand. Can declare side when rolling for it; Bolt Action 3rd Edition Armies of France Army Book: Pg. 31","Le Feu Tue - French Forward Artillery Observers may call in a second Artillery Barrage after the first barrage has been resolved.; Bolt Action 3rd Edition Armies of France Army Book: Pg. 31","Lack of Radios - Can give a vehicle that does not have the Command Vehicle keyword the Command Vehicle rule for free or for 10 pts. If for free, rduce the radius from 12” to 6”; Bolt Action 3rd Edition Armies of France Army Book: Pg. 31"
+				]
+			},
+			{
+				"name": "Free France",
 				"alignment": "Allies"
 			},
 			{
@@ -446,7 +457,7 @@
 					"Artillery Support - When rolling on Smoke/Arty Barrage Table, roll two dice and pick highest result; Bolt Action, 3rd Edition Great Britain Army Book: Pg. 22",
 					"Come on, Lads! - British Officers increase Morale Bonus by 1. Reduce their cover save they might receive by 1; Bolt Action, 3rd Edition Great Britain Army Book: Pg. 22",
 					"Fix Bayonets! - For every three models in a unit involved in Close Quarters, add an Additional die when rolling to damage; Bolt Action, 3rd Edition Great Britain Army Book: Pg. 22",
-					"For King and Country - Select Units gain the ability to be Guards, Commandos, Airborne, and Chindits; Bolt Action, 3rd Edition Great Britain Army Book: Pg. 22","Rifle Platoon Support - May add an additional Light Mortar to Rifle Platoons, increasing the Max from 1 to 2; Bolt Action, 3rd Edition Great Britain Army Book: Pg. ###"
+					"For King and Country - Select Units gain the ability to be Guards, Commandos, Airborne, and Chindits; Bolt Action, 3rd Edition Great Britain Army Book: Pg. 22"
 				]
 			},
 			{
@@ -133730,19 +133741,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 14,
+						"points": 236,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 18,
+						"points": 295,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 22,
+						"points": 354,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -134116,19 +134127,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 236,
+						"points": 240,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 295,
+						"points": 300,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 354,
+						"points": 360,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -141734,6 +141745,10 @@
 			},
 			{
 				"name": "M4 'Sherman' 75mm Medium Tank",
+				"displayLink":[
+					["Warlord Games","https://Blarg.Honk.Blarg"],
+					["Rubicon USA","https://Blarg.Honk.Blarg2"]
+				],
 				"validationKeys": ["TotalVehicle"],
 				"factions": [],
 				"order": 1,
