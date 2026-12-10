@@ -4352,7 +4352,25 @@
 						"quantity": -1
 					},
 					{
-						"property": "Pistol         ",
+						"property": "Pistols",
+						"quantity": 1
+					}
+				]
+			},
+			{
+				"name": "Rifles for the Unarmed Men",
+				"special": "-",
+				"specialRules": [],
+				"range": 12,
+				"shots": 1,
+				"pen": 0,
+				"adjustlocalQuantities": [
+					{
+						"key": "secondary",
+						"quantity": -1
+					},
+					{
+						"property": "Rifles",
 						"quantity": 1
 					}
 				]
@@ -68219,6 +68237,22 @@
 						"unlockedByLocal": ["Inexperienced"],
 						"max": 7,
 						"addsModels": 1
+					},
+					{
+						"name": "Pistols for the Unarmed Men",
+						"points": 1,
+						"increment": true,
+						"unlockedByLocal": ["Additional Unarmed Men"],
+						"max": 7,
+						"maxKey": "gun"
+					},
+					{
+						"name": "Rifles for the Unarmed Men",
+						"points": 2,
+						"increment": true,
+						"unlockedByLocal": ["Additional Unarmed Men"],
+						"max": 7,
+						"maxKey": "gun"
 					},
 					{
 						"name": "Victory Banner",
