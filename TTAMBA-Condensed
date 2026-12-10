@@ -55112,7 +55112,7 @@
 				"localQuantityDisplay": [
 					{
 						"key": "primary",
-						"property": "Rifles",
+						"property": "Cavalry Carbines",
 						"quantity": 5
 					}
 				],
@@ -55227,7 +55227,7 @@
 				"keywords": ["Behind Enemy Lines"],
 				"periods": ["middlePeriod","latePeriod"],
 				"specialText": "Period: M|L\n 1 NCO\n 4 Riflemen",
-				"equipment": ["Rifles"]
+				"equipment": ["Cavalry Carbines"]
 			},
 			{
 				"name": "Fallschirmjäger",
@@ -58619,7 +58619,7 @@
 				"localQuantityDisplay": [
 					{
 						"key": "primary",
-						"property": "Rifles",
+						"property": "Cavalry Carbines",
 						"quantity": 5
 					}
 				],
@@ -58739,7 +58739,7 @@
 				"keywords": ["Fanatics"],
 				"periods": ["middlePeriod","latePeriod"],
 				"specialText": "Period: M|L\n 1 NCO\n 4 Riflemen",
-				"equipment": ["Rifles"]
+				"equipment": ["Cavalry Carbines"]
 			},
 			{
 				"name": "Waffen-SS Infantry",
@@ -64957,7 +64957,7 @@
 				],
 				"keywords": ["Cavalry","Fanatics"],
 				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
-				"specialText": "Period: E|M|L\n 1 NCO\n 4 Soldiers",
+				"specialText": "Period: E|M|L\n 1 NCO\n 4 Soldiers\n Horse Mounted Unit",
 				"equipment": ["Cavalry Carbines"]
 			},
 			{
@@ -67387,7 +67387,7 @@
 				"localQuantityDisplay": [
 					{
 						"key": "primary",
-						"property": "Rifles",
+						"property": "Cavalry Carbines",
 						"quantity": 5
 					}
 				],
@@ -67473,7 +67473,7 @@
 				"keywords": [],
 				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
 				"specialText": "Period: E|M|L\n 1 NCO\n 4 Soldiers",
-				"equipment": ["Rifles"]
+				"equipment": ["Cavalry Carbines"]
 			},
 			{
 				"name": "Cossacks",
@@ -67493,7 +67493,7 @@
 				"localQuantityDisplay": [
 					{
 						"key": "primary",
-						"property": "Rifles",
+						"property": "Cavalry Carbines",
 						"quantity": 5
 					}
 				],
@@ -67586,7 +67586,7 @@
 				"keywords": ["Behind Enemy Lines","Skilled Riders"],
 				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
 				"specialText": "Period: E|M|L\n 1 NCO\n 4 Soldiers",
-				"equipment": ["Rifles"]
+				"equipment": ["Cavalry Carbines"]
 			},
 			{
 				"name": "Guards Squad",
@@ -68806,7 +68806,7 @@
 				"localQuantityDisplay": [
 					{
 						"key": "primary",
-						"property": "Rifles",
+						"property": "SMGs",
 						"quantity": 5
 					}
 				],
@@ -68849,7 +68849,7 @@
 					},
 					{
 						"name": "Infantry LMG",
-						"points": 15,
+						"points": 11,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
