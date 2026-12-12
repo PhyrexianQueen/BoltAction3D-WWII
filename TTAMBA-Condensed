@@ -157899,6 +157899,12 @@
 				"order": 1,
 				"availableIn": [
 					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
+					},
+					{
+						"all": [{ "in": "Air Support"	}, { "in": "Vichy France" }]			
+					},
+					{
 						"all": [{ "in": "Air Support"	}, { "in": "Third Republic French Army" }]
 					}
 				],
@@ -157943,6 +157949,12 @@
 				"order": 1,
 				"availableIn": [
 					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
+					},
+					{
+						"all": [{ "in": "Air Support"	}, { "in": "Vichy France" }]			
+					},
+					{
 						"all": [{ "in": "Air Support"	}, { "in": "Third Republic French Army" }]				
 					}
 				],
@@ -157986,6 +157998,9 @@
 				"factions": [],
 				"order": 1,
 				"availableIn": [
+					{
+						"all": [{ "in": "Air Support"	}, { "in": "Vichy France" }]			
+					},
 					{
 						"all": [{ "in": "Air Support"	}, { "in": "Third Republic French Army" }]			
 					}
@@ -158224,6 +158239,9 @@
 				"order": 1,
 				"availableIn": [
 					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
+					},
+					{
 						"all": [{ "in": "Air Support"	}, { "in": "Italian National Republican Army" }]			
 					},
 					{
@@ -158376,6 +158394,9 @@
 						"all": [{ "in": "Air Support"	}, { "in": "East Africa Command" }]			
 					},
 					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
+					},
+					{
 						"all": [{ "in": "Air Support"	}, { "in": "Italian Co-Belligerent Army" }]			
 					},
 					{
@@ -158430,6 +158451,9 @@
 					},
 					{
 						"all": [{ "in": "Air Support"	}, { "in": "East Africa Command" }]			
+					},
+					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
 					},
 					{
 						"all": [{ "in": "Air Support"	}, { "in": "Italian Co-Belligerent Army" }]			
@@ -159106,6 +159130,9 @@
 				"order": 1,
 				"availableIn": [
 					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
+					},
+					{
 						"all": [{ "in": "Air Support"	}, { "in": "Soviet Union" }]			
 					}
 				],
@@ -159668,12 +159695,15 @@
 				"equipment": ["Wing Mounted Sextet HMGs"]
 			},
 			{
-				"name": "P-39 'Airacobra' Fighter",
+				"name": "Bell P-39 'Airacobra' Fighter",
 				"factions": [],
 				"order": 1,
 				"availableIn": [
 					{
 						"all": [{ "in": "Air Support"	}, { "in": "Australia" }]			
+					},
+					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
 					},
 					{
 						"all": [{ "in": "Air Support"	}, { "in": "Italian Co-Belligerent Army" }]			
@@ -159721,10 +159751,13 @@
 				"equipment": ["Nose Mounted Heavy Autocannon","Wing Mounted Twin HMGs","Wing Mounted Quad MMGs"]
 			},
 			{
-				"name": "P-47 'Thunderbolt' Fighter-bomber",
+				"name": "Republic P-47 'Thunderbolt' Fighter-bomber",
 				"factions": [],
 				"order": 1,
 				"availableIn": [
+					{
+						"all": [{ "in": "Air Support"	}, { "in": "Free France" }]			
+					},
 					{
 						"all": [{ "in": "Air Support"	}, { "in": "Italian Co-Belligerent Army" }]			
 					},
@@ -159781,7 +159814,7 @@
 				"equipment": ["Wing Mounted HMGs","x8"]
 			},
 			{
-				"name": "F4U 'Corsair' Fighter",
+				"name": "Vought F4U 'Corsair' Fighter",
 				"factions": [],
 				"order": 1,
 				"availableIn": [
