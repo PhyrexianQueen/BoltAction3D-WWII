@@ -44649,26 +44649,17 @@
 					{
 						"name": "Inexperienced",
 						"points": 25,
-						"requireChooseOneKey": "morale",
-						"availableIn":[
-							"Third Republic French Army"
-						]
+						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"points": 35,
-						"requireChooseOneKey": "morale",
-						"availableIn":[
-							"Third Republic French Army"
-						]
+						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"points": 46,
-						"requireChooseOneKey": "morale",
-						"availableIn":[
-							"Third Republic French Army"
-						]
+						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Motorcycles",
@@ -44764,26 +44755,17 @@
 					{
 						"name": "Inexperienced",
 						"points": 25,
-						"requireChooseOneKey": "morale",
-						"availableIn":[
-							"Third Republic French Army"
-						]
+						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"points": 35,
-						"requireChooseOneKey": "morale",
-						"availableIn":[
-							"Third Republic French Army"
-						]
+						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"points": 46,
-						"requireChooseOneKey": "morale",
-						"availableIn":[
-							"Third Republic French Army"
-						]
+						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Motorcycles",
