@@ -22373,6 +22373,9 @@
 				"factions": [],
 				"availableIn": [
 					{
+						"all": [{ "in": "Rifle Platoon" }, { "in": "Vichy France" }]			
+					},
+					{
 						"all": [{ "in": "Rifle Platoon" }, { "in": "Third Republic French Army" }]			
 					}
 				],
