@@ -22388,7 +22388,7 @@
 						"quantity": 1
 					}
 				],
-				"sortPriority": 1,
+				"sortPriority": 2,
 				"limits": [
 					{
 						"key": "Medic",
