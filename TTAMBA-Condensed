@@ -1459,7 +1459,7 @@
 				"pen": "+5",
 				"he": 2,
 				"special": "AT Gun",
-				"specialRules": ["Fixed Front","HE 2”","Anti-Tank Gun"]
+				"specialRules": ["Front Arc","HE 2”","Anti-Tank Gun"]
 			},
 			{
 				"name": "Hull Mounted Medium AT Gun with Improved HE (M3 Lee)",
@@ -1469,6 +1469,16 @@
 				"he": 2,
 				"special": "AT Gun",
 				"specialRules": ["Front Arc","Side Arc","HE 2”","Anti-Tank Gun"]
+			},
+			{
+				"name": "Hull Medium AT Gun with Improved Ballistics",
+				"definition": "Against targets within half of its range, the Medium AT Gun has a base Pen value of +6 instead of +5; Bolt Action, 3rd Edition Armies of the Soviet Union Army Book: Pg. 58",
+				"range": 60,
+				"shots": 1,
+				"pen": "+5",
+				"he": 1,
+				"special": "Fixed, AT Gun, Team Weapon",
+				"specialRules": ["HE 1”","Front Arc","Anti-Tank Gun"]
 			},
 			{
 				"name": "Front Facing Medium AT Gun",
@@ -1719,6 +1729,14 @@
 				"pen": 0,
 				"special": "-",
 				"specialRules": ["Front Arc"]
+			},
+			{
+				"name": "Linked Hull Mounted Twin LMGs",
+				"range": 36,
+				"shots": 4,
+				"pen": 0,
+				"special": "-",
+				"specialRules": ["Front Arc","Linked"]
 			},
 			{
 				"name": "Hull Mounted Rifle",
@@ -2310,6 +2328,14 @@
 				"name": "Turret Mounted Coaxial MMG",
 				"range": 36,
 				"shots": 3,
+				"pen": 0,
+				"special": "Coaxial",
+				"specialRules": ["360° Arc","Coaxial"]
+			},
+			{
+				"name": "Turret Mounted Coaxial Twin MMGs",
+				"range": 36,
+				"shots": 6,
 				"pen": 0,
 				"special": "Coaxial",
 				"specialRules": ["360° Arc","Coaxial"]
@@ -10094,9 +10120,10 @@
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1,
-						"unlockedByLocal": ["Ayo Gurkhali!"],
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)","Ayo Gurkhali!"],
 						"availableIn": [
-							"India"
+							"India",
+							"Soviet Union"
 						]
 					},
 					{
@@ -10106,9 +10133,10 @@
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 5,
-						"unlockedByLocal": ["Ayo Gurkhali!"],
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)","Ayo Gurkhali!"],
 						"availableIn": [
-							"India"
+							"India",
+							"Soviet Union"
 						]
 					},
 					{
@@ -10119,7 +10147,7 @@
 						"maxKey": "gun",
 						"localLimit": 1,
 						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Inexperienced   ","Regular","Regular   ","Veteran","Veteran   "],
-						"unavailableWithLocal": "Ayo Gurkhali!",
+						"unavailableWithLocal": ["Hammer and Sickle (Naval Brigade)","Ayo Gurkhali!"],
 						"availableIn": [
 							"Australia",
 							"Canada",
@@ -10212,7 +10240,7 @@
 						"maxKey": "gun",
 						"localLimit": 5,
 						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran"],
-						"unavailableWithLocal": "Ayo Gurkhali!",
+						"unavailableWithLocal": ["Hammer and Sickle (Naval Brigade)","Ayo Gurkhali!"],
 						"availableIn": [
 							"Australia",
 							"Canada",
@@ -16953,9 +16981,10 @@
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1,
-						"unlockedByLocal": ["Ayo Gurkhali!"],
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)","Ayo Gurkhali!"],
 						"availableIn": [
-							"India"
+							"India",
+							"Soviet Union"
 						]
 					},
 					{
@@ -16965,9 +16994,10 @@
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 5,
-						"unlockedByLocal": ["Ayo Gurkhali!"],
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)","Ayo Gurkhali!"],
 						"availableIn": [
-							"India"
+							"India",
+							"Soviet Union"
 						]
 					},
 					{
@@ -16978,7 +17008,7 @@
 						"maxKey": "gun",
 						"localLimit": 1,
 						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran"],
-						"unavailableWithLocal": "Ayo Gurkhali!",
+						"unavailableWithLocal": ["Hammer and Sickle (Naval Brigade)","Ayo Gurkhali!"],
 						"availableIn": [
 							"Australia",
 							"Canada",
@@ -17035,6 +17065,7 @@
 						"maxKey": "gun",
 						"localLimit": 4,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"availableIn": [
 							"Chinese Central Army (GKZ)",
 							"Chinese Communists (GKZ)",
@@ -20560,9 +20591,28 @@
 					},
 					{
 						"name": "SMGs",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Guard Dogs"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 2
+					},
+					{
+						"name": "NCO SMG",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Guard Dogs"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 1
+					},
+					{
+						"name": "SMGs",
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced"],
+						"unavailableWithLocal": "Guard Dogs",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 2
@@ -20572,12 +20622,13 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced"],
+						"unavailableWithLocal": "Guard Dogs",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
 					},
 					{
-						"name": "Guard Dog",
+						"name": "Guard Dogs",
 						"unlockedByLocal": ["Inexperienced"],
 						"points": 2
 					},
@@ -29124,7 +29175,7 @@
 				"equipment": ["Rifles"]
 			},
 			{
-				"name": "Forward Artillery Observer (SU)",
+				"name": "Forward Artillery Observer         ",
 				"factions": [],
 				"order": 1,
 				"availableIn": [
@@ -29183,9 +29234,28 @@
 					},
 					{
 						"name": "SMGs",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 2
+					},
+					{
+						"name": "NCO SMG",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 1
+					},
+					{
+						"name": "SMGs",
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 2
@@ -29195,6 +29265,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
@@ -29455,7 +29526,7 @@
 				"equipment": ["Rifles"]
 			},
 			{
-				"name": "Forward Air Observer (SU)",
+				"name": "Forward Air Observer         ",
 				"factions": [],
 				"order": 1,
 				"availableIn": [
@@ -29514,9 +29585,28 @@
 					},
 					{
 						"name": "SMGs",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 2
+					},
+					{
+						"name": "NCO SMG",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 1
+					},
+					{
+						"name": "SMGs",
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 2
@@ -29526,6 +29616,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
@@ -36249,7 +36340,7 @@
 						"addsModels": 1
 					},
 					{
-						"name": "Naval Brigade NCO SMGs",
+						"name": "NCO SMGs",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36258,7 +36349,7 @@
 						"localLimit": 1
 					},
 					{
-						"name": "Naval Brigade SMGs",
+						"name": "SMGs",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36271,6 +36362,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
@@ -36280,6 +36372,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 3
@@ -36378,7 +36471,7 @@
 						"addsModels": 1
 					},
 					{
-						"name": "Naval Brigade NCO SMG",
+						"name": "NCO SMG",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36388,7 +36481,7 @@
 						"localLimit": 1
 					},
 					{
-						"name": "Naval Brigade SMGs",
+						"name": "SMGs",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36402,6 +36495,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"availableIn": ["Soviet Union"],
 						"max": "parentModels",
 						"maxKey": "gun",
@@ -36412,6 +36506,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"availableIn": ["Soviet Union"],
 						"max": "parentModels",
 						"maxKey": "gun",
@@ -36517,7 +36612,7 @@
 						"addsModels": 1
 					},
 					{
-						"name": "Naval Brigade NCO SMG",
+						"name": "NCO SMG",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36526,7 +36621,7 @@
 						"localLimit": 1
 					},
 					{
-						"name": "Naval Brigade SMGs",
+						"name": "SMGs",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36539,6 +36634,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
@@ -36548,6 +36644,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 3
@@ -36655,7 +36752,7 @@
 						"addsModels": 1
 					},
 					{
-						"name": "Naval Brigade NCO SMG",
+						"name": "NCO SMG",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36664,7 +36761,7 @@
 						"localLimit": 1
 					},
 					{
-						"name": "Naval Brigade SMGs",
+						"name": "SMGs",
 						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Hammer and Sickle (Naval Brigade)"],
@@ -36677,6 +36774,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
@@ -36686,6 +36784,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Hammer and Sickle (Naval Brigade)",
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 3
@@ -75699,7 +75798,7 @@
 					},
 					{
 						"name": "Horses",
-						"points": 3,
+						"points": 4,
 						"perModel": true,
 						"key": "horsesHQ",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -76171,9 +76270,27 @@
 					},
 					{
 						"name": "NCO SMG",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Guard Dogs"],
+						"max": "parentModels",
+						"localLimit": 1,
+						"maxKey": "gun"
+					},
+					{
+						"name": "SMGs",
+						"points": 3,
+						"increment": true,
+						"unlockedByLocal": ["Guard Dogs"],
+						"max": "parentModels",
+						"maxKey": "gun"
+					},
+					{
+						"name": "NCO SMG",
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Guard Dogs",
 						"max": "parentModels",
 						"localLimit": 1,
 						"maxKey": "gun"
@@ -76183,6 +76300,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unavailableWithLocal": "Guard Dogs",
 						"max": "parentModels",
 						"maxKey": "gun"
 					},
@@ -76196,7 +76314,7 @@
 						"maxKey": "gun"
 					},
 					{
-						"name": "Guard Dog",
+						"name": "Guard Dogs",
 						"points": 2,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -76607,7 +76725,7 @@
 						"addsModels": 1
 					},
 					{
-						"name": "Guard Dog",
+						"name": "Guard Dogs",
 						"points": 2,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
 					},
@@ -148024,19 +148142,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 236,
+						"points": 228,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 295,
+						"points": 285,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 354,
+						"points": 342,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -148064,7 +148182,7 @@
 				"keywords": ["Slow Load"],
 				"periods": ["latePeriod"],
 				"specialText": "Period: L\n Damage Value: 11+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Heavy AT Gun","Turret Mounted Coaxial MMG","Rear Facing Turret Mounted MMG","Hull Mounted MMG"]
+				"equipment": ["Turret Mounted Heavy AT Gun","Turret Mounted Coaxial MMG","Rear Facing Turret Mounted MMG"]
 			},
 			{
 				"name": "IS-3 Heavy Tank",
@@ -148576,12 +148694,26 @@
 						"availableIn": ["Soviet Union"],
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 0
+					},
+					{
+						"name": "Hull Mounted MMG",
+						"requireChooseOneKey": "hullMG",
+						"availableIn": ["Soviet Union"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 0
+					},
+					{
+						"name": "Remove Hull Mounted MMG",
+						"requireChooseOneKey": "hullMG",
+						"availableIn": ["Soviet Union"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 0
 					}
 				],
 				"keywords": [],
 				"periods": ["middlePeriod","latePeriod"],
 				"specialText": "Period: M|L\n Damage Value: 10+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Heavy AT Gun","Turret Mounted Coaxial MMG","Rear Facing Turret Mounted MMG","Hull Mounted MMG"]
+				"equipment": ["Turret Mounted Heavy AT Gun","Turret Mounted Coaxial MMG","Rear Facing Turret Mounted MMG"]
 			},
 			{
 				"name": "Lend Lease A17 'Tetrarch' Mk.VII Light Tank",
@@ -148911,6 +149043,11 @@
 						"chooseOneKey": "command",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 0
+					},
+					{
+						"name": "Linked Hull Mounted Twin LMGs",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 15
 					}
 				],
 				"keywords": ["Vulnerable"],
@@ -149417,6 +149554,11 @@
 						"chooseOneKey": "command",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 0
+					},
+					{
+						"name": "Reinforced Front Armor",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 33
 					}
 				],
 				"keywords": [],
@@ -149809,6 +149951,11 @@
 						"chooseOneKey": "command",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 0
+					},
+					{
+						"name": "Reinforced Front Armor",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 33
 					}
 				],
 				"keywords": [],
@@ -149861,12 +150008,24 @@
 						"chooseOneKey": "command",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 0
+					},
+					{
+						"name": "Hull Mounted Medium AT Gun",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"requireChooseOneKey": "priWeapon",
+						"points": 0
+					},
+					{
+						"name": "Hull Mounted Medium AT Gun with Improved Ballistics",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"requireChooseOneKey": "priWeapon",
+						"points": 15
 					}
 				],
 				"keywords": ["Open Topped"],
 				"periods": ["earlyPeriod"],
 				"specialText": "Period: E\n Damage Value: 7+\n Tracked Vehicle",
-				"equipment": ["Hull Mounted Medium AT Gun","Hull Mounted LMG"]
+				"equipment": ["Hull Mounted LMG"]
 			},
 			{
 				"name": "T-26A Light Tank",
@@ -150536,19 +150695,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 56,
+						"points": 62,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 70,
+						"points": 78,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 84,
+						"points": 94,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -150567,7 +150726,7 @@
 				"keywords": ["Amphibious"],
 				"periods": ["earlyPeriod","middlePeriod"],
 				"specialText": "Period: E|M\n Damage Value: 7+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted HMG","Turret Mounted Coaxial MMG"]
+				"equipment": ["Linked Turret Mounted HMG and MMG"]
 			},
 			{
 				"name": "T-50 Light Infantry Tank",
@@ -150624,7 +150783,14 @@
 					{
 						"name": "Turret Mounted Coaxial MMG",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"points": 5
+						"points": 5,
+						"chooseOneKey": "coax"
+					},
+					{
+						"name": "Turret Mounted Coaxial Twin MMGs",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 15,
+						"chooseOneKey": "coax"
 					}
 				],
 				"keywords": [],
