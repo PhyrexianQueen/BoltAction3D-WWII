@@ -3775,7 +3775,7 @@
 				"pen": "+3 / HE",
 				"he": 1,
 				"special": "Shape Charge",
-				"specialRules": ["Shape Charge","HE 1”"]
+				"specialRules": ["Shape Charge","HE 1”","Team Weapon"]
 			},
 			{
 				"name": "Type 89 Grenade Launcher",
@@ -6151,6 +6151,10 @@
 				"definition": "PHY, DON'T FORGET TO ADD THESE"
 			},
 			{
+				"name": "Auxiliary",
+				"definition": "This vehicle cannot be given the Command Vehicle special rule and therefore cannot be the command vehicle in an Armored Platoon; Bolt Action 3rd Edition Armies of Germany Errata PDF: Pg. 2"
+			},
+			{
 				"name": "Test Bed",
 				"definition": "Requires an additional Order Test; Swedish Unofficial Rules"
 			},
@@ -7320,7 +7324,7 @@
 			},
 			{
 				"name": "LZ Signals",
-				"definition": "If at least one unit with LZ Signals is not in Reserve, then any friendly paratroopers, pathfinders, and glider units in reserve may re-roll failed order tests to come onto the table from reserve; Bolt Action, 3rd Edition Armies of the United States of America Army Book: Pg. 36"
+				"definition": "If at least one unit with LZ Signals is not in Reserve, then any friendly paratroopers, pathfinders, glider units, units upgraded to Airborned and Airbone Armored Jeeps in reserve may re-roll failed order tests to come onto the table from reserve; Bolt Action, 3rd Edition Armies of the United States of America Army Book: Pg. 36 / Armies of the United States of America Errata PDF: Pg. 1"
 			},
 			{
 				"name": "Manco la fortuna!",
@@ -10664,7 +10668,9 @@
 							["Rifle Platoon", "Italian National Republican Army"],
 							["Engineer Platoon", "Italian National Republican Army"],
 							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"]
+							["Engineer Platoon", "Soviet Union"],
+							["Rifle Platoon", "United States of America"],
+							["Engineer Platoon", "United States of America"]
 						]
 					},
 					{
@@ -10688,7 +10694,8 @@
 							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
 							["Recce Platoon", "Italian Co-Belligerent Army"],
 							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"]
+							["Recce Platoon", "Soviet Union"],
+							["Recce Platoon", "United States of America"]
 						]
 					},
 					{
@@ -10711,9 +10718,7 @@
 							["Rifle Platoon", "Denmark (GKZ)"],
 							["Engineer Platoon", "Denmark (GKZ)"],
 							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
+							["Engineer Platoon", "Japan"]
 						]
 					},
 					{
@@ -12579,6 +12584,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -13017,6 +13031,15 @@
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
 						"maxKey": "gun"
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Wire Cutters",
@@ -15677,6 +15700,15 @@
 							"Italian National Republican Army"
 						],
 						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Folgore AT Grenades",
@@ -18851,7 +18883,9 @@
 							["Rifle Platoon", "Italian National Republican Army"],
 							["Engineer Platoon", "Italian National Republican Army"],
 							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"]
+							["Engineer Platoon", "Soviet Union"],
+							["Rifle Platoon", "United States of America"],
+							["Engineer Platoon", "United States of America"]
 						]
 					},
 					{
@@ -18875,7 +18909,8 @@
 							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
 							["Recce Platoon", "Italian Co-Belligerent Army"],
 							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"]
+							["Recce Platoon", "Soviet Union"],
+							["Recce Platoon", "United States of America"]
 						]
 					},
 					{
@@ -18898,9 +18933,7 @@
 							["Rifle Platoon", "Denmark (GKZ)"],
 							["Engineer Platoon", "Denmark (GKZ)"],
 							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
+							["Engineer Platoon", "Japan"]
 						]
 					},
 					{
@@ -19754,6 +19787,15 @@
 						"limit": 1,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 50
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Folgore AT Grenades",
@@ -21824,6 +21866,15 @@
 						"unlockedByLocal": ["Veteran"],
 						"max": 2,
 						"addsModels": 1
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -27653,6 +27704,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -28002,6 +28062,15 @@
 						"name": "Folgore AT Grenades",
 						"points": 3,
 						"unlockedByLocal": ["Paracadutisti"],
+						"perModel": true
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
 						"perModel": true
 					},
 					{
@@ -30180,7 +30249,18 @@
 						"localLimit": 2,
 						"availableIn": [
 							"Germany",
-							"Sweden (PL)",
+							"Sweden (PL)"
+						]
+					},
+					{
+						"name": "Additional SMGs",
+						"points": 5,
+						"increment": true,
+						"unlockedByLocal": ["Regular","Veteran"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 2,
+						"availableIn": [
 							"United States of America"
 						]
 					},
@@ -30833,6 +30913,15 @@
 						"name": "Folgore AT Grenades",
 						"points": 3,
 						"unlockedByLocal": ["Paracadutisti"],
+						"perModel": true
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
 						"perModel": true
 					},
 					{
@@ -34277,6 +34366,15 @@
 						"requireChooseOneKey": "morale"
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Defend the Fatherland! (Gebirgsjäger)",
 						"points": 1,
 						"perModel": true,
@@ -34437,6 +34535,15 @@
 						"addsPrefix": "Vet. ",
 						"points": 104,
 						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Defend the Fatherland! (Gebirgsjäger)",
@@ -35028,6 +35135,15 @@
 						"unlockedByLocal": ["Alpini"]
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -35191,6 +35307,15 @@
 						"points": 0,
 						"perModel": true,
 						"unlockedByLocal": ["Alpini"]
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -39479,6 +39604,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -41555,6 +41689,7 @@
 			},
 			{
 				"name": "Goliath Demolition Team",
+				"validationKeys": ["EngineerTeams"],
 				"factions": [],
 				"order": 1,
 				"availableIn": [
@@ -42537,6 +42672,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -42642,6 +42786,15 @@
 						"addsPrefix": "Vet. ",
 						"points": 120,
 						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Wire Cutters",
@@ -46254,6 +46407,15 @@
 						"unlockedByLocal": ["Alpini"]
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -46382,6 +46544,15 @@
 						"points": 0,
 						"perModel": true,
 						"unlockedByLocal": ["Alpini"]
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -48219,6 +48390,15 @@
 						"unlockedByLocal": ["Alpini"]
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -48315,19 +48495,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 35,
+						"points": 32,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 50,
+						"points": 45,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 65,
+						"points": 59,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -49286,19 +49466,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 46,
+						"points": 42,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 65,
+						"points": 60,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 84,
+						"points": 78,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -50663,6 +50843,15 @@
 						"points": 0,
 						"perModel": true,
 						"unlockedByLocal": ["Alpini"]
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -70759,6 +70948,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Wire Cutters",
 						"points": 1,
 						"perModel": true,
@@ -71042,6 +71240,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Giovani Fascisti",
 						"points": 2,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -71252,6 +71459,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Wire Cutters",
 						"points": 1,
 						"perModel": true,
@@ -71358,6 +71574,15 @@
 							"Royal Italian Army (Regio Esercito)"
 						],
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"perModel": true
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
 						"perModel": true
 					},
 					{
@@ -71554,6 +71779,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Wire Cutters",
 						"points": 1,
 						"perModel": true,
@@ -71654,6 +71888,15 @@
 						"name": "Anti-Tank Grenades",
 						"points": 2,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"perModel": true
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
 						"perModel": true
 					},
 					{
@@ -71957,6 +72200,15 @@
 						"name": "Arditi Camionettisti",
 						"points": 1,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"perModel": true
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
 						"perModel": true
 					},
 					{
@@ -72514,6 +72766,15 @@
 						"perModel": true
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Wire Cutters",
 						"points": 1,
 						"perModel": true,
@@ -73010,6 +73271,13 @@
 					{
 						"name": "Giretsu",
 						"points": 2,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
+					},
+					{
+						"name": "Bicycles",
+						"points": 1,
+						"key": "bicyclesHQ",
 						"perModel": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
 					},
@@ -73593,6 +73861,13 @@
 						"unlockedByLocal": ["Veteran"],
 						"availableIn": ["Japan"],
 						"requireChooseOneKey": "reqSNLF"
+					},
+					{
+						"name": "Bicycles",
+						"points": 1,
+						"key": "bicyclesHQ",
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
 					},
 					{
 						"name": "Giretsu",
@@ -79429,7 +79704,7 @@
 					},
 					{
 						"name": "SMGs",
-						"points": 4,
+						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
 						"max": "parentModels",
@@ -79438,7 +79713,7 @@
 					},
 					{
 						"name": "NCO SMG",
-						"points": 4,
+						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
 						"max": "parentModels",
@@ -80866,7 +81141,7 @@
 					},
 					{
 						"name": "NCO SMG",
-						"points": 4,
+						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
 						"max": "parentModels",
@@ -80875,7 +81150,7 @@
 					},
 					{
 						"name": "SMGs",
-						"points": 4,
+						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
 						"max": "parentModels",
@@ -92121,6 +92396,15 @@
 						"unlockedByLocal": "Defend the Fatherland! (Gebirgsjäger)"
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Defend the Fatherland! (Fallschirmjäger)",
 						"points": 1,
 						"perModel": true,
@@ -93843,7 +94127,7 @@
 				],
 				"keywords": ["Transport","Tow"],
 				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
-				"specialText": "Period: E|M|L\n Damage Value: 6+\n Transport: 3\n Tow: L/M AT Gun, L Howitzer, L AA Gun\n Tracked Bike",
+				"specialText": "Period: E|M|L\n Damage Value: 6+\n Transport: 3\n Tow: L/M AT Gun, L Howitzer, L AA Gun, Recoilless Artillery\n Tracked Bike",
 				"equipment": []
 			},
 			{
@@ -100676,6 +100960,15 @@
 						"unlockedByLocal": ["Alpini"]
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -100793,6 +101086,15 @@
 						"points": 0,
 						"perModel": true,
 						"unlockedByLocal": ["Alpini"]
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -101002,6 +101304,15 @@
 						"unlockedByLocal": ["Alpini"]
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -101185,6 +101496,15 @@
 						"addsModels": 1
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Camicie Nere)",
 						"points": 0,
 						"perModel": true,
@@ -101299,6 +101619,15 @@
 						"points": 0,
 						"perModel": true,
 						"unlockedByLocal": ["Alpini"]
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -101432,6 +101761,15 @@
 						"points": 0,
 						"perModel": true,
 						"unlockedByLocal": ["Alpini"]
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -101583,6 +101921,15 @@
 						"unlockedByLocal": ["Alpini"]
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -101688,19 +102035,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 54,
+						"points": 59,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 75,
+						"points": 80,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 96,
+						"points": 101,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -101714,6 +102061,15 @@
 						"points": 0,
 						"perModel": true,
 						"unlockedByLocal": ["Alpini"]
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Alpini)",
@@ -101868,6 +102224,15 @@
 						"unlockedByLocal": ["Alpini"]
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Alpini)",
 						"points": 1,
 						"perModel": true,
@@ -102019,6 +102384,15 @@
 						"requireChooseOneKey": "morale"
 					},
 					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
+					},
+					{
 						"name": "Avanti! (Camicie Nere)",
 						"points": 0,
 						"perModel": true,
@@ -102138,6 +102512,15 @@
 						"points": 10,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"addsModels": 1
+					},
+					{
+						"name": "Fanatics",
+						"points": 2,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Italian National Republican Army"
+						],
+						"perModel": true
 					},
 					{
 						"name": "Avanti! (Camicie Nere)",
@@ -105058,7 +105441,7 @@
 						"points": 10
 					},
 					{
-						"name": "Rear Facing Hull Mounted MMG",
+						"name": "Rear Facing Pintle Mounted MMG",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 10
 					},
@@ -105075,6 +105458,164 @@
 				"keywords": ["Transport","Tow","Open Topped"],
 				"periods": ["latePeriod"],
 				"specialText": "Period: L\n Damage Value: 7+ Transport: 13\n Tow: L/M AT Gun, L/M Howitzer, L AA Gun\n Half-Track Vehicle",
+				"equipment": []
+			},
+			{
+				"name": "Daihatsu-Class Landing Craft",
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Company Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Rifle Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Recce Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Engineer Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Artillery Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Heavy Weapons Platoon"	}, { "in": "Japan" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 15,
+				"requiredChildren": [
+					{
+						"elementPropertyName": "options",
+						"name": "Recce",
+						"in": [
+							[
+								"Recce Platoon"
+							]
+						],
+						"points": 10
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 36,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 45,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 54,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Recce",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10,
+						"availableIn":[
+							"Recce Platoon",
+							"Recce Platoon "
+						]
+					}
+				],
+				"keywords": ["Transport","Slow","Landing Craft","Waterborne"],
+				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
+				"specialText": "Period: E|M|L\n Damage Value: 6+ Transport: 70 or One Vehicle with DV 8+ or Less and 36\n Boat",
+				"equipment": ["Pintle Mounted HMG"]
+			},
+			{
+				"name": "Toku Daihatsu-Class Landing Craft",
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Company Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Rifle Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Recce Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Engineer Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Artillery Platoon"	}, { "in": "Japan" }]			
+					},
+					{
+						"all": [{ "in": "Heavy Weapons Platoon"	}, { "in": "Japan" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 15,
+				"requiredChildren": [
+					{
+						"elementPropertyName": "options",
+						"name": "Recce",
+						"in": [
+							[
+								"Recce Platoon"
+							]
+						],
+						"points": 10
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 64,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 80,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 96,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Pintle Mounted HMG",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 0,
+						"requireChooseOneKey": "priWeapon"
+					},
+					{
+						"name": "Pintle Mounted Light Autocannon",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10,
+						"requireChooseOneKey": "priWeapon"
+					},
+					{
+						"name": "Recce",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10,
+						"availableIn":[
+							"Recce Platoon",
+							"Recce Platoon "
+						]
+					}
+				],
+				"keywords": ["Transport","Slow","Landing Craft","Waterborne","Open Topped"],
+				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
+				"specialText": "Period: E|M|L\n Damage Value: 6+ Transport: 100 or Two Vehicles with DV 8+ or Less or One Vehicle with DV 8+ or Less and 50\n Boat",
 				"equipment": []
 			},
 			{
@@ -121090,14 +121631,6 @@
 						"requireChooseOneKey": "morale"
 					},
 					{
-						"name": "Command Vehicle",
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"availableIn":[
-							"Germany"
-						],
-						"points": 10
-					},
-					{
 						"name": "Axis Support",
 						"points": 0,
 						"limit": 1,
@@ -121109,7 +121642,7 @@
 						"requireChooseOneKey": "AS"
 					}
 				],
-				"keywords": ["Remote Controlled"],
+				"keywords": ["Auxiliary","Remote Controlled"],
 				"periods": ["middlePeriod","latePeriod"],
 				"specialText": "Period: M|L\n Damage Value: 7+\n Tracked Vehicle",
 				"equipment": ["Heavy Charge"]
@@ -124213,19 +124746,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 88,
+						"points": 84,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 110,
+						"points": 105,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 132,
+						"points": 126,
 						"availableIn":[
 							"Germany"
 						],
@@ -124254,7 +124787,7 @@
 				"keywords": ["One Man Turret","Slow","Armored All Around"],
 				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
 				"specialText": "Period: E|M|L\n Damage Value: 8+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Low Velocity Light AT Gun","Hull Mounted MMG"]
+				"equipment": ["Turret Mounted Low Velocity Light AT Gun","Turret Mounted Coaxial MMG"]
 			},
 			{
 				"name": "Panzer R35/R40 Light Tank",
@@ -128078,6 +128611,95 @@
 				"periods": ["earlyPeriod"],
 				"specialText": "Period: E\n Damage Value: 8+\n Wheeled Vehicle",
 				"equipment": ["Turret Mounted Light Autocannon","Turret Mounted Coaxial German MMG"]
+			},
+			{
+				"name": "Sd.Kfz 234/2 Luchsturm Heavy Armored Car",
+				"validationKeys": ["TotalVehicle"],
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Armored Platoon "	}, { "in": "Bulgaria" }]			
+					},
+					{
+						"all": [{ "in": "Armored Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Armored Platoon "	}, { "in": "Hungary" }]			
+					},
+					{
+						"all": [{ "in": "Armored Platoon "	}, { "in": "Romania" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 9,
+				"requiredChildren": [
+					{
+						"elementPropertyName": "options",
+						"name": "Axis Support",
+						"in": [
+							[
+								"Armored Platoon "
+							]
+						],
+						"points": 0,
+						"limit": 1
+					}
+				],
+				"limits": [
+					{
+						"key": "Tanks",
+						"limit": 5,
+						"perParent": true
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 76,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 95,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 114,
+						"availableIn":[
+							"Germany"
+						],
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Command Vehicle",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn":[
+							"Germany"
+						],
+						"points": 10
+					},
+					{
+						"name": "Axis Support",
+						"points": 0,
+						"limit": 1,
+						"availableIn":[
+							"Bulgaria",
+							"Hungary",
+							"Romania"
+						],
+						"requireChooseOneKey": "AS"
+					}
+				],
+				"keywords": ["Recce","Dual Directional Steering"],
+				"periods": ["earlyPeriod"],
+				"specialText": "Period: E\n Damage Value: 7+\n Wheeled Vehicle",
+				"equipment": ["Turret Mounted Light Autocannon"]
 			},
 			{
 				"name": "Sd.Kfz 232 Heavy Armored Command Car",
@@ -133737,19 +134359,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 180,
+						"points": 120,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 230,
+						"points": 270,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 280,
+						"points": 320,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -133761,7 +134383,7 @@
 				"keywords": ["Slow"],
 				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
 				"specialText": "Period: E|M|L\n Damage Value: 10+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Light Howitzer","Turret Mounted Coaxial MMG","Hull Mounted MMG"]
+				"equipment": ["Turret Mounted Medium Howitzer","Turret Mounted Coaxial MMG","Hull Mounted MMG"]
 			},
 			{
 				"name": "A22 'Churchill' Mk.VI Heavy Tank",
@@ -133899,19 +134521,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 265,
+						"points": 305,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 340,
+						"points": 380,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 415,
+						"points": 455,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -133923,7 +134545,7 @@
 				"keywords": ["Slow"],
 				"periods": ["latePeriod"],
 				"specialText": "Period: L\n Damage Value: 11+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Light Howitzer","Turret Mounted Coaxial MMG","Hull Mounted MMG"]
+				"equipment": ["Turret Mounted Medium Howitzer","Turret Mounted Coaxial MMG","Hull Mounted MMG"]
 			},
 			{
 				"name": "A27L 'Centaur' CS Medium Tank",
@@ -134382,19 +135004,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 158,
+						"points": 126,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 198,
+						"points": 158,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 238,
+						"points": 190,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -136427,13 +137049,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 56,
+						"points": 62,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 70,
+						"points": 78,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 94,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -136445,7 +137073,7 @@
 				"keywords": [],
 				"periods": ["earlyPeriod","middlePeriod"],
 				"specialText": "Period: E|M\n Damage Value: 7+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted HMG","Turret Mounted Coaxial MMG"]
+				"equipment": ["Linked Turret Mounted HMG and MMG"]
 			},
 			{
 				"name": "LRDG Armed Trucks",
@@ -136773,19 +137401,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 92,
+						"points": 84,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 115,
+						"points": 105,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 138,
+						"points": 126,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -136802,7 +137430,7 @@
 				"keywords": [],
 				"periods": ["latePeriod"],
 				"specialText": "Period: L\n Damage Value: 7+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Light AT Gun","Turret Mounted Coaxial MMG","Hull Mounted MMG"]
+				"equipment": ["Turret Mounted Light AT Gun","Turret Mounted Coaxial MMG"]
 			},
 			{
 				"name": "M3 'Grant' / 'Lee' Mk.I Medium Tank",
@@ -136815,9 +137443,6 @@
 					},
 					{
 						"all": [{ "in": "Armored Platoon"	}, { "in": "Great Britain" }]			
-					},
-					{
-						"all": [{ "in": "Armored Platoon"	}, { "in": "India" }]			
 					},
 					{
 						"all": [{ "in": "Armored Platoon"	}, { "in": "New Zealand" }]			
@@ -136860,6 +137485,104 @@
 				"keywords": ["Vulnerable","Easily Catches Fire"],
 				"periods": ["earlyPeriod","middlePeriod"],
 				"specialText": "Period: E|M\n Damage Value: 9+\n Tracked Vehicle",
+				"equipment": ["Hull Mounted Medium AT Gun with Improved HE (M3 Lee)","Turret Mounted Coaxial MMG","Turret Mounted Light AT Gun"]
+			},
+			{
+				"name": "M3 'Grant' / 'Lee' Mk.I Medium Tank  ",
+				"validationKeys": ["TotalVehicle"],
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Armored Platoon"	}, { "in": "India" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 9,
+				"limits": [
+					{
+						"key": "Tanks",
+						"limit": 5,
+						"perParent": true
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 180,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 225,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Command Vehicle",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10
+					},
+					{
+						"name": "Turret Mounted MMG",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10
+					}
+				],
+				"keywords": ["Vulnerable","Easily Catches Fire"],
+				"periods": ["middlePeriod"],
+				"specialText": "Period: M\n Damage Value: 9+\n Tracked Vehicle",
+				"equipment": ["Hull Mounted Medium AT Gun with Improved HE (M3 Lee)","Turret Mounted Coaxial MMG","Turret Mounted Light AT Gun"]
+			},
+			{
+				"name": "M3 'Grant' / 'Lee' Mk.I Medium Tank ",
+				"validationKeys": ["TotalVehicle"],
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Armored Platoon"	}, { "in": "Australia" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 9,
+				"limits": [
+					{
+						"key": "Tanks",
+						"limit": 5,
+						"perParent": true
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 180,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 225,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Command Vehicle",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10
+					},
+					{
+						"name": "Turret Mounted MMG",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10
+					}
+				],
+				"keywords": ["Vulnerable","Easily Catches Fire"],
+				"periods": ["middlePeriod","latePeriod"],
+				"specialText": "Period: M|L\n Damage Value: 9+\n Tracked Vehicle",
 				"equipment": ["Hull Mounted Medium AT Gun with Improved HE (M3 Lee)","Turret Mounted Coaxial MMG","Turret Mounted Light AT Gun"]
 			},
 			{
@@ -136969,16 +137692,10 @@
 				"order": 1,
 				"availableIn": [
 					{
-						"all": [{ "in": "Armored Platoon"	}, { "in": "Australia" }]			
-					},
-					{
 						"all": [{ "in": "Armored Platoon"	}, { "in": "East Africa Command" }]			
 					},
 					{
 						"all": [{ "in": "Armored Platoon"	}, { "in": "Great Britain" }]			
-					},
-					{
-						"all": [{ "in": "Armored Platoon"	}, { "in": "India" }]			
 					}
 				],
 				"points": 0,
@@ -137022,6 +137739,56 @@
 				"equipment": ["Hull Mounted Medium AT Gun with Improved HE (M3 Lee)","Turret Mounted Coaxial MMG","Turret Mounted Light AT Gun","Turret Mounted MMG"]
 			},
 			{
+				"name": "M3A5 'Grant' Mk.II Medium Tank ",
+				"validationKeys": ["TotalVehicle"],
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Armored Platoon"	}, { "in": "Australia" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 9,
+				"limits": [
+					{
+						"key": "Tanks",
+						"limit": 5,
+						"perParent": true
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 192,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 240,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 288,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Command Vehicle",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10
+					}
+				],
+				"keywords": ["Vulnerable"],
+				"periods": ["middlePeriod","latePeriod"],
+				"specialText": "Period: M|L\n Damage Value: 9+\n Tracked Vehicle",
+				"equipment": ["Hull Mounted Medium AT Gun with Improved HE (M3 Lee)","Turret Mounted Coaxial MMG","Turret Mounted Light AT Gun","Turret Mounted MMG"]
+			},
+			{
 				"name": "M3 'Stuart' Mk.I / Mk.II Light Tank",
 				"validationKeys": ["TotalVehicle"],
 				"factions": [],
@@ -137060,31 +137827,36 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 108,
+						"points": 100,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 135,
+						"points": 125,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 162,
+						"points": 150,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Command Vehicle",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 10
+					},
+					{
+						"name": "Linked Hull Mounted Twin LMGs",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 15
 					}
 				],
 				"keywords": ["Vulnerable"],
 				"periods": ["earlyPeriod","middlePeriod"],
 				"specialText": "Period: E|M\n Damage Value: 8+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Coaxial MMG","Turret Mounted Light AT Gun","Hull Mounted Twin MMGs"]
+				"equipment": ["Turret Mounted Coaxial MMG","Turret Mounted Light AT Gun","Hull Mounted MMG"]
 			},
 			{
 				"name": "M3 'Stuart' Mk.I / Mk.II Recce Light Tank",
@@ -137416,6 +138188,9 @@
 					},
 					{
 						"all": [{ "in": "Armored Platoon"	}, { "in": "Great Britain" }]			
+					},
+					{
+						"all": [{ "in": "Armored Platoon"	}, { "in": "India" }]			
 					},
 					{
 						"all": [{ "in": "Armored Platoon"	}, { "in": "New Zealand" }]			
@@ -141317,7 +142092,7 @@
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 85,
+						"points": 95,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -143715,6 +144490,23 @@
 						"requireChooseOneKey": "morale"
 					},
 					{
+						"name": "Turret Mounted Low Velocity Light AT Gun",
+						"points": 0,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"requireChooseOneKey": "priWeapon"
+					},
+					{
+						"name": "Turret Mounted Light AT Gun",
+						"points": 10,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"requireChooseOneKey": "priWeapon"
+					},
+					{
+						"name": "Remove One Man Turret",
+						"points": 10,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
+					},
+					{
 						"name": "Command Vehicle w/ Radios",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"points": 10,
@@ -143730,7 +144522,7 @@
 				"keywords": ["Amphibious","One Man Turret"],
 				"periods": ["middlePeriod","latePeriod"],
 				"specialText": "Period: M|L\n Damage Value: 7+\n Tracked Vehicle",
-				"equipment": ["Turret Mounted Low Velocity Light AT Gun","Turret Mounted Coaxial MMG","Hull Mounted MMG"]
+				"equipment": ["Turret Mounted Coaxial MMG","Hull Mounted MMG"]
 			},
 			{
 				"name": "Type 2 Ke-To Light Tank",
@@ -157157,7 +157949,7 @@
 					{
 						"name": "Pintle Mounted HMG",
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"points": 15
+						"points": 25
 					},
 					{
 						"name": "Rear Facing Light AT Gun",
