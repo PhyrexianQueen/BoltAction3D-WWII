@@ -20701,7 +20701,7 @@
 					},
 					{
 						"name": "Additional Men",
-						"points": 7,
+						"points": 9,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced"],
 						"max": 4,
@@ -76829,7 +76829,7 @@
 				"equipment": ["Rifles"]
 			},
 			{
-				"name": "Rifle Squad",
+				"name": "Rifle Squad ",
 				"validationKeys": ["RifleTeams"],
 				"factions": [],
 				"order": 1,
@@ -77458,7 +77458,7 @@
 				"equipment": ["SMGs"]
 			},
 			{
-				"name": "Veteran Squad",
+				"name": "Veteran Guard Squad",
 				"validationKeys": ["RifleTeams"],
 				"factions": [],
 				"order": 1,
@@ -151805,19 +151805,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 84,
+						"points": 120,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 105,
+						"points": 150,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 126,
+						"points": 180,
 						"requireChooseOneKey": "morale"
 					},
 					{
@@ -151880,19 +151880,19 @@
 					{
 						"name": "Inexperienced",
 						"addsPrefix": "Inex. ",
-						"points": 94,
+						"points": 130,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Regular",
 						"addsPrefix": "Reg. ",
-						"points": 115,
+						"points": 160,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 136,
+						"points": 190,
 						"requireChooseOneKey": "morale"
 					},
 					{
