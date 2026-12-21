@@ -2849,6 +2849,14 @@
 				"specialRules": ["360° Arc","Flak"]
 			},
 			{
+				"name": "Pintle Mounted Twin MMG Team",
+				"range": 36,
+				"shots": 12,
+				"pen": 0,
+				"special": "Flak",
+				"specialRules": ["Fixed","Flak","Team Weapon"]
+			},
+			{
 				"name": "Front Facing Pintle Mounted Vickers K",
 				"range": 36,
 				"shots": 3,
@@ -5754,6 +5762,16 @@
 				"specialRules": []
 			},
 			{
+				"name": "Intelligence ",
+				"definition": "Unit becomes an Intelligence Officer. Once per game, at the start of any turn while the Intel Officer is alive, you may attempt to activate before the first die is drawn. Roll a D6, on a 4+, you succeed and may pull an Order Dice to activate. Veteran Intel Officer gets +1 to roll, Inexperienced Intel Officer gets -1 to roll; Bolt Action, 3rd Editon Army of Books",
+				"specialRules": []
+			},
+			{
+				"name": "Intelligence  ",
+				"definition": "Unit becomes an Intelligence Officer. Once per game, at the start of any turn while the Intel Officer is alive, you may attempt to activate before the first die is drawn. Roll a D6, on a 4+, you succeed and may pull an Order Dice to activate. Veteran Intel Officer gets +1 to roll, Inexperienced Intel Officer gets -1 to roll; Bolt Action, 3rd Editon Army of Books",
+				"specialRules": []
+			},
+			{
 				"name": "Intelligence Gathering ",
 				"definition": "Gain the Intelligence Ability, ignoring the morale modifiers. Instead, modify the D6 roll by +1 if the squad has more than 10 models in it. On a 4+, the player activating this ability can choose any dice from the bag; Bolt Action, 3rd Edition Armies of Framce Army Book: Pg. 94",
 				"specialRules": ["Intelligence"]
@@ -6145,7 +6163,7 @@
 			},
 			{
 				"name": "Det Fria Kriget",
-				"definition": "This unit cannot be issued orders via a Snap-To. When given an Advance Order, instead of firing, you may turn the order die to an Ambush Order and put the unit on Ambush. If the unit is entering the table from reserve on a Run Order, at the end of the Run, you may turn the order die to an Ambush Order and put the unit on Ambush; Communiy Rule",
+				"definition": "This unit cannot be issued orders via a Snap-To unless the Officer issuing the Sanp to also has 'Det Fria Friget'. When given an Advance Order, instead of firing, you may turn the order die to an Ambush Order and put the unit on Ambush. If the unit is entering the table from reserve on a Run Order, at the end of the Run, you may turn the order die to an Ambush Order and put the unit on Ambush; Communiy Rule",
 				"specialRules": ["Behind Enemy Lines"]
 			},
 			{
@@ -10888,9 +10906,18 @@
 							"Slovakia (ZC)",
 							"South Africa",
 							"Soviet Union",
-							"Sweden (PL)",
 							"Switzerland (GKZ)",
 							"United States of America"
+						]
+					},
+					{
+						"name": "Intelligence  ",
+						"replaceParentName": "HQ Intelligence Officer",
+						"limit": 2,
+						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "],
+						"points": 25,
+						"availableIn": [
+							"Sweden (PL)"
 						]
 					},
 					{
@@ -17791,9 +17818,18 @@
 							"Slovakia (ZC)",
 							"South Africa",
 							"Soviet Union",
-							"Sweden (PL)",
 							"Switzerland (GKZ)",
 							"United States of America"
+						]
+					},
+					{
+						"name": "Intelligence  ",
+						"replaceParentName": "HQ Intelligence Officer",
+						"limit": 2,
+						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "],
+						"points": 25,
+						"availableIn": [
+							"Sweden (PL)"
 						]
 					},
 					{
@@ -50192,6 +50228,111 @@
 				"periods": ["middlePeriod"],
 				"specialText": "Period: M\n 1 MG Operator\n 2 Weapon Assitants",
 				"equipment": ["MMG Team"]
+			},
+			{
+				"name": "Twin Medium Machine Gun Team",
+				"validationKeys": ["HeavyWepTeams"],
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Heavy Weapons Platoon"	}, { "in": "Sweden (PL)" }]			
+					}
+				],
+				"points": 0,
+				"models": 3,
+				"localQuantityDisplay": [
+					{
+						"key": "primary",
+						"property": "MG Operator",
+						"quantity": 1
+					},
+					{
+						"key": "secondary",
+						"property": "Loader/Assistant",
+						"quantity": 2
+					}
+				],
+				"sortPriority": 7,
+				"limits": [
+					{
+						"key": "Main Team",
+						"limit": 5,
+						"perParent": true
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 45,
+						"requireChooseOneKey": "morale",
+						"availableIn": [
+							"Sweden (PL)"
+						]
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 60,
+						"requireChooseOneKey": "morale",
+						"availableIn": [
+							"Sweden (PL)"
+						]
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 75,
+						"availableIn": [
+							"Sweden (PL)"
+						],
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Skis",
+						"points": 0,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": [
+							"Sweden (PL)"
+						]
+					},
+					{
+						"name": "Life Guard",
+						"points": 2,
+						"perModel": true,
+						"unlockedByLocal": ["Regular","Veteran"],
+						"availableIn": ["Sweden (PL)"],
+						"chooseOneKey": "natRuSwe"
+					},
+					{
+						"name": "Det Fria Kriget",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Regular","Veteran"],
+						"availableIn": ["Sweden (PL)"],
+						"chooseOneKey": "natRuSwe"
+					},
+					{
+						"name": "Free Ranger",
+						"points": 2,
+						"perModel": true,
+						"unlockedByLocal": ["Veteran"],
+						"availableIn": ["Sweden (PL)"],
+						"chooseOneKey": "natRuSwe"
+					},
+					{
+						"name": "Wire Cutters",
+						"points": 1,
+						"perModel": true,
+						"special": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran","Inexperienced","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "]
+					}
+				],
+				"keywords": [],
+				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
+				"specialText": "Period: E|M|L\n 1 MG Operator\n 2 Weapon Assitants",
+				"equipment": ["Pintle Mounted Twin MMG Team"]
 			},
 			{
 				"name": "Medium Machine Gun Team, US Gear",
@@ -108799,7 +108940,7 @@
 				"keywords": ["Transport","Tow","Open Topped"],
 				"periods": ["middlePeriod","latePeriod"],
 				"specialText": "Period: M|L\n Damage Value: 7+\n Transport: 16\n Tow: L/M AT Gun, L/M Howitzer, L/H AA Gun\n Wheeled Vehicle",
-				"equipment": ["Pintle Mounted MMG"]
+				"equipment": ["Pintle Mounted Twin MMGs"]
 			},
 			{
 				"name": "Volvo TVB Terrängdragbil m/40",
