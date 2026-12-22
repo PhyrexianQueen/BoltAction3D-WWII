@@ -78182,12 +78182,12 @@
 					{
 						"name": "Veteran",
 						"addsPrefix": "Vet. ",
-						"points": 60,
+						"points": 75,
 						"requireChooseOneKey": "morale"
 					},
 					{
 						"name": "Additional Men",
-						"points": 10,
+						"points": 12,
 						"increment": true,
 						"unlockedByLocal": ["Regular"],
 						"max": 5,
@@ -78195,7 +78195,7 @@
 					},
 					{
 						"name": "Additional Men",
-						"points": 10,
+						"points": 15,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
 						"max": 5,
