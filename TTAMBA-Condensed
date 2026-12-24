@@ -600,7 +600,7 @@
 				"alignment": "Neutral",
 				"PL": true,
 				"additionalRules": [
-					"C-byrån - Intelligence Officer Upgrade costs 25pts. Intelligence may be purchased twice, per force; Communiy Rule",
+					"C-byrån - Enemy Units that are Outflanking, may not enter the table in your deployment zone. If you and your opponent would use Intelligence on a Company Commander or a Platoon Commander on the same turn, you may still use your Intelligence; Communiy Rule",
 					"Sweden wants to defend itself, can defend itself, and must defend itself! - If a Swedish Infantry Unit would fail a morale test, reroll and accept the results of the second roll. If a Swedish Infantry would fail an order test, the may go Down as normal or if there is an enemy unit within 12”, they may issue a Run Order to assault the enemy unit. The unit gains Fanatics for this combat if it does not have the rule; Communiy Rules",
 					"The Callup - Infantry Units do not apply the -1 penalty to hit during shooting for being Inexperienced as long as the Unit has 0 Pins; Communiy Rules"
 				]
@@ -10906,18 +10906,9 @@
 							"Slovakia (ZC)",
 							"South Africa",
 							"Soviet Union",
+							"Sweden (PL)",
 							"Switzerland (GKZ)",
 							"United States of America"
-						]
-					},
-					{
-						"name": "Intelligence  ",
-						"replaceParentName": "HQ Intelligence Officer",
-						"limit": 2,
-						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "],
-						"points": 25,
-						"availableIn": [
-							"Sweden (PL)"
 						]
 					},
 					{
@@ -17786,8 +17777,9 @@
 					},
 					{
 						"name": "Intelligence",
+						"replaceParentName": "HQ Intelligence Officer",
 						"limit": 1,
-						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "],
 						"points": 50,
 						"availableIn": [
 							"Australia",
@@ -17809,7 +17801,7 @@
 							"Hungary",
 							"India",
 							"Netherlands",
-							"New Zealands",
+							"New Zealand",
 							"Norway",
 							"Partisans",
 							"Poland",
@@ -17818,18 +17810,9 @@
 							"Slovakia (ZC)",
 							"South Africa",
 							"Soviet Union",
+							"Sweden (PL)",
 							"Switzerland (GKZ)",
 							"United States of America"
-						]
-					},
-					{
-						"name": "Intelligence  ",
-						"replaceParentName": "HQ Intelligence Officer",
-						"limit": 2,
-						"unlockedByLocal": ["Inexperienced","Inexperienced  ","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "],
-						"points": 25,
-						"availableIn": [
-							"Sweden (PL)"
 						]
 					},
 					{
