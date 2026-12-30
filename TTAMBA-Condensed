@@ -73024,6 +73024,15 @@
 						"chooseOneKey": "NCO"
 					},
 					{
+						"name": "SMGs",
+						"points": 4,
+						"increment": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 2
+					},
+					{
 						"name": "Infantry LMGs",
 						"points": 15,
 						"increment": true,
