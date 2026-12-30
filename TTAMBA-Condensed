@@ -66650,7 +66650,7 @@
 						"name": "NCO SMG",
 						"points": 4,
 						"increment": true,
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": 1,
 						"maxKey": "gun",
 						"localLimit": 1
@@ -66659,7 +66659,7 @@
 						"name": "SMGs",
 						"points": 4,
 						"increment": true,
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
 						"maxKey": "gun"
 					},
@@ -66667,7 +66667,7 @@
 						"name": "NCO Assault Rifle",
 						"points": 6,
 						"increment": true,
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": 1,
 						"maxKey": "gun",
 						"localLimit": 1
@@ -66676,7 +66676,7 @@
 						"name": "Assault Rifle",
 						"points": 6,
 						"increment": true,
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
 						"maxKey": "gun"
 					},
@@ -66684,7 +66684,7 @@
 						"name": "German LMG",
 						"points": 15,
 						"increment": true,
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 2
@@ -66694,13 +66694,13 @@
 						"points": 15,
 						"increment": true,
 						"periods":["middlePeriod","latePeriod"],
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": 4
 					},
 					{
 						"name": "Anti-Tank Grenades",
 						"points": 2,
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"perModel": true
 					},
 					{
