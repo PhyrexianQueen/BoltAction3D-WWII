@@ -200,7 +200,7 @@
 						"costDisplayIfEmpty": 
 							{
 								"propertyName": "options",
-								"names": ["Regular","Inexperienced","Inexperienced ","Inexperienced  ","Veteran","Hollywood"]
+								"names": ["Regular","Regular   ","Inexperienced","Inexperienced ","Inexperienced  ","Inexperienced   ","Veteran   ","Veteran","Hollywood"]
 							},
 						"sortPrioritySeparators": true,
                         "sortPriorityLabels": {
@@ -63025,7 +63025,7 @@
 				"equipment": ["Cavalry Carbines"]
 			},
 			{
-				"name": "Fallschirmjäger",
+				"name": "Fallschirmjäger (Early War Gear)",
 				"validationKeys": ["RifleTeams"],
 				"factions": [],
 				"order": 1,
@@ -63114,11 +63114,136 @@
 						"localLimit": 1
 					},
 					{
+						"name": "Anti-Tank Grenades",
+						"points": 2,
+						"unlockedByLocal": ["Veteran"],
+						"perModel": true
+					},
+					{
+						"name": "Wire Cutters",
+						"points": 1,
+						"perModel": true,
+						"special": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran","Inexperienced","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "]
+					}
+				],
+				"keywords": ["Stubborn"],
+				"periods": ["earlyPeriod","middlePeriod"],
+				"specialText": "Period: E|M\n 1 NCO\n 4 Riflemen",
+				"equipment": ["Rifles"]
+			},
+			{
+				"name": "Fallschirmjäger (Late War Gear)",
+				"validationKeys": ["RifleTeams"],
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Rifle Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Recce Platoon"	}, { "in": "Germany" }]			
+					}
+				],
+				"points": 0,
+				"models": 5,
+				"localQuantityDisplay": [
+					{
+						"key": "primary",
+						"property": "Rifles",
+						"quantity": 5
+					}
+				],
+				"sortPriority": 3,
+				"limits": [
+					{
+						"key": "Rifle Team",
+						"limit": 4,
+						"perParent": true
+					}
+				],
+				"options": [
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 70,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Additional Men",
+						"points": 14,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": 5,
+						"addsModels": 1
+					},
+					{
+						"name": "NCO SMG",
+						"points": 4,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": 1,
+						"maxKey": "gun",
+						"localLimit": 1
+					},
+					{
+						"name": "SMGs",
+						"points": 4,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 6
+					},
+					{
+						"name": "NCO Pistol",
+						"points": -1,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": 1,
+						"maxKey": "gun",
+						"localLimit": 1
+					},
+					{
+						"name": "Pistols",
+						"points": -1,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": "parentModels",
+						"maxKey": "gun"
+					},
+					{
+						"name": "NCO Assault Rifle",
+						"points": 6,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": 1,
+						"maxKey": "gun",
+						"localLimit": 1
+					},
+					{
+						"name": "Assault Rifles",
+						"points": 6,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 6
+					},
+					{
+						"name": "German LMG",
+						"points": 15,
+						"increment": true,
+						"unlockedByLocal": ["Veteran"],
+						"max": "parentModels",
+						"maxKey": "gun",
+						"localLimit": 2
+					},
+					{
 						"name": "Panzerfaust",
 						"points": 15,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
-						"periods": ["latePeriod"],
 						"max": 4
 					},
 					{
@@ -63136,8 +63261,8 @@
 					}
 				],
 				"keywords": ["Stubborn"],
-				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
-				"specialText": "Period: E|M|L\n 1 NCO\n 4 Riflemen",
+				"periods": ["middlePeriod","latePeriod"],
+				"specialText": "Period: M|L\n 1 NCO\n 4 Riflemen",
 				"equipment": ["Rifles"]
 			},
 			{
