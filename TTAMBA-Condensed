@@ -276,6 +276,24 @@
 	}
 ],
 "dataTableKeys": ["units"],
+"profileCard": 
+	{
+		"dataSources": ["units"],
+		"loadout": 
+			{
+				"rulesStat": "Special",
+				"showModels": true,
+				"showPoints": true,
+				"optionFields": [
+					{
+						"key": "morale",
+						"label": "Morale"
+					}
+				],
+				"detailsProperty": "specialText",
+				"omitDetails": "^(Period:|[0-9])"
+			}
+	},
 "data":
 	{
 		"factions": [
@@ -7935,7 +7953,7 @@
 			},
 			{
 				"name": "Rifle Platoon",
-				"specialText": "Platoon Commander: 1\n Infantry Squads (Not-Eng): 2-4\n Medic: 0-1\n FAO (Arty or Air): 0-1\n Sniper: 0-1\n AT Team: 0-1\n Light Mortar: 0-1\n Transport: Per Unit in the Platoon\n",
+				"specialText": "Platoon Commander: 1\n Infantry Squads (Not-Eng): 2-4\n Medic: 0-1\n FAO (Arty or Air): 0-1\n Sniper: 0-1\n AT Team: 0-1\n Light Mortar: 0-2\n Transport: Per Unit in the Platoon\n",
 				"decreaseModelCount": 1,
 				"validations":[
 					{
