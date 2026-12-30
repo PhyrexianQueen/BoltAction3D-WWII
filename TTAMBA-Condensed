@@ -12825,7 +12825,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -17340,7 +17339,7 @@
 						"availableIn": [
 							"Australia",
 							"Canada",
-							"East Africa",
+							"East Africa Command",
 							"Great Britain",
 							"India",
 							"New Zealand",
@@ -17368,7 +17367,7 @@
 							"Chinese Warlords - Yunnan Clique (GKZ)",
 							"Czechoslovak Republic (GKZ)",
 							"Denmark (GKZ)",
-							"East Africa",
+							"East Africa Command",
 							"Germany",
 							"Great Britain",
 							"India",
@@ -17991,14 +17990,6 @@
 						"unlockedByLocal": ["Regular","Veteran"],
 						"availableIn": ["Denmark (GKZ)"],
 						"chooseOneKey": "natRuD-GKZ"
-					},
-					{
-						"name": "Pangas",
-						"points": 0,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"availableIn": ["East Africa Command"],
-						"requireChooseKey": "pangas"
 					},
 					{
 						"name": "Desert Mounted Infantry",
@@ -18864,7 +18855,7 @@
 						"name": "Battle Flag",
 						"points": 25,
 						"increment": true,
-						"max": 1,
+						"max": "parentModels",
 						"maxKey": "gun",
 						"limit": 1,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
@@ -20078,7 +20069,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -36064,6 +36054,10 @@
 				"name": "Kirikomi Tai - Suicide Anti-Infantry Team",
 				"factions": [],
 				"order": 1,
+				"unavailableWith":[
+					"AT Rifle Team     ",
+					"Improvised Anti-Tank Team"
+				],
 				"availableIn": [
 					{
 						"all": [{ "in": "Rifle Platoon"	}, { "in": "Japan" }]			
@@ -36085,7 +36079,7 @@
 				"limits": [
 					{
 						"key": "AT Team",
-						"limit": 1,
+						"limit": 2,
 						"perParent": true
 					}
 				],
@@ -36144,7 +36138,8 @@
 					{
 						"key": "AT Team",
 						"limit": 3,
-						"perParent": true
+						"perParent": true,
+						"cost": 0.5
 					}
 				],
 				"options": [
@@ -36180,148 +36175,13 @@
 				"equipment": ["Satchel Charge / Grenades"]
 			},
 			{
-				"name": "Kirikomi Tai - Suicide Anti-Infantry Team - ExSel",
-				"factions": [],
-				"order": 1,
-				"availableIn": [
-					{
-						"all": [{ "in": "Rifle Platoon"	}, { "in": "Japan" }]			
-					},
-					{
-						"all": [{ "in": "Recce Platoon"	}, { "in": "Japan" }]			
-					}
-				],
-				"points": 0,
-				"models": 1,
-				"localQuantityDisplay": [
-					{
-						"key": "primary",
-						"property": "Satchel Charge / Grenades",
-						"quantity": 1
-					}
-				],
-				"sortPriority": 4,
-				"limits": [
-					{
-						"key": "Kamikaze",
-						"limit": 1,
-						"perParent": true
-					}
-				],
-				"quantityLimitedBy": [
-					{
-						"unit": [
-							"Nikuhaku - Suicide Anti-Tank Team",
-							"Kirikomi Tai - Suicide Anti-Infantry Team"
-						],
-						"ratio": 1,
-						"sharedWithKey": "Kamikaze"
-					}
-				],
-				"options": [
-					{
-						"name": "Inexperienced",
-						"addsPrefix": "Inex. ",
-						"points": 14,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Regular",
-						"addsPrefix": "Reg. ",
-						"points": 20,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Veteran",
-						"addsPrefix": "Vet. ",
-						"points": 26,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Wire Cutters",
-						"points": 1,
-						"perModel": true,
-						"special": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran","Inexperienced","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "]
-					}
-				],
-				"keywords": ["Fanatics","Infiltrator","Kamikaze","Extra Selection - AT Team"],
-				"periods": ["middlePeriod","latePeriod"],
-				"specialText": "Period: M|L\n 1 Soldier",
-				"equipment": ["Satchel Charge / Grenades"]
-			},
-			{
-				"name": "Kirikomi Tai - Suicide Anti-Infantry Team  Platoon - ExSel",
-				"factions": [],
-				"order": 1,
-				"availableIn": [
-					{
-						"all": [{ "in": "Heavy Weapons Platoon"	}, { "in": "Japan" }]			
-					}
-				],
-				"points": 0,
-				"models": 1,
-				"localQuantityDisplay": [
-					{
-						"key": "primary",
-						"property": "Satchel Charge / Grenades",
-						"quantity": 1
-					}
-				],
-				"sortPriority": 4,
-				"limits": [
-					{
-						"key": "Kamikaze",
-						"limit": 3,
-						"perParent": true
-					}
-				],
-				"quantityLimitedBy": [
-					{
-						"unit": [
-							"Nikuhaku - Suicide Anti-Tank Team ",
-							"Kirikomi Tai - Suicide Anti-Infantry Team  Platoon"
-						],
-						"ratio": 1,
-						"sharedWithKey": "Kamikaze"
-					}
-				],
-				"options": [
-					{
-						"name": "Inexperienced",
-						"addsPrefix": "Inex. ",
-						"points": 14,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Regular",
-						"addsPrefix": "Reg. ",
-						"points": 20,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Veteran",
-						"addsPrefix": "Vet. ",
-						"points": 26,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Wire Cutters",
-						"points": 1,
-						"perModel": true,
-						"special": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran","Inexperienced","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "]
-					}
-				],
-				"keywords": ["Fanatics","Infiltrator","Kamikaze","Extra Selection - AT Team"],
-				"periods": ["middlePeriod","latePeriod"],
-				"specialText": "Period: M|L\n 1 Soldier",
-				"equipment": ["Satchel Charge / Grenades"]
-			},
-			{
 				"name": "Nikuhaku - Suicide Anti-Tank Team",
 				"factions": [],
 				"order": 1,
+				"unavailableWith":[
+					"AT Rifle Team     ",
+					"Improvised Anti-Tank Team"
+				],
 				"availableIn": [
 					{
 						"all": [{ "in": "Rifle Platoon"	}, { "in": "Japan" }]			
@@ -36343,7 +36203,7 @@
 				"limits": [
 					{
 						"key": "AT Team",
-						"limit": 1,
+						"limit": 2,
 						"perParent": true
 					}
 				],
@@ -36402,7 +36262,8 @@
 					{
 						"key": "AT Team",
 						"limit": 3,
-						"perParent": true
+						"perParent": true,
+						"cost": 0.5
 					}
 				],
 				"options": [
@@ -36433,145 +36294,6 @@
 					}
 				],
 				"keywords": ["Fanatics","Infiltrator","Kamikaze","Extra Selection - AT Team","Tank Hunters"],
-				"periods": ["middlePeriod","latePeriod"],
-				"specialText": "Period: M|L\n 1 Soldier",
-				"equipment": ["Lunge Explosive"]
-			},
-			{
-				"name": "Nikuhaku - Suicide Anti-Tank Team - ExSel",
-				"factions": [],
-				"order": 1,
-				"availableIn": [
-					{
-						"all": [{ "in": "Rifle Platoon"	}, { "in": "Japan" }]			
-					},
-					{
-						"all": [{ "in": "Recce Platoon"	}, { "in": "Japan" }]			
-					}
-				],
-				"points": 0,
-				"models": 1,
-				"localQuantityDisplay": [
-					{
-						"key": "primary",
-						"property": "Lunge Explosive",
-						"quantity": 1
-					}
-				],
-				"sortPriority": 4,
-				"limits": [
-					{
-						"key": "Kamikaze",
-						"limit": 1,
-						"perParent": true
-					}
-				],
-				"quantityLimitedBy": [
-					{
-						"unit": [
-							"Nikuhaku - Suicide Anti-Tank Team",
-							"Kirikomi Tai - Suicide Anti-Infantry Team"
-						],
-						"ratio": 1,
-						"sharedWithKey": "Kamikaze"
-					}
-				],
-				"options": [
-					{
-						"name": "Inexperienced",
-						"addsPrefix": "Inex. ",
-						"points": 14,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Regular",
-						"addsPrefix": "Reg. ",
-						"points": 20,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Veteran",
-						"addsPrefix": "Vet. ",
-						"points": 26,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Wire Cutters",
-						"points": 1,
-						"perModel": true,
-						"special": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran","Inexperienced","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "]
-					}
-				],
-				"keywords": ["Fanatics","Infiltrator","Kamikaze","Extra Selection - AT Team","Tank Hunters"],
-				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
-				"specialText": "Period: E|M|L\n 1 Soldier",
-				"equipment": ["Lunge Explosive"]
-			},
-			{
-				"name": "Nikuhaku - Suicide Anti-Tank Team  Platoon - ExSel",
-				"factions": [],
-				"order": 1,
-				"availableIn": [
-					{
-						"all": [{ "in": "Heavy Weapons Platoon"	}, { "in": "Japan" }]			
-					}
-				],
-				"points": 0,
-				"models": 1,
-				"localQuantityDisplay": [
-					{
-						"key": "primary",
-						"property": "Lunge Explosive",
-						"quantity": 1
-					}
-				],
-				"sortPriority": 4,
-				"limits": [
-					{
-						"key": "Kamikaze",
-						"limit": 3,
-						"perParent": true
-					}
-				],
-				"quantityLimitedBy": [
-					{
-						"unit": [
-							"Nikuhaku - Suicide Anti-Tank Team ",
-							"Kirikomi Tai - Suicide Anti-Infantry Team  Platoon"
-						],
-						"ratio": 1,
-						"sharedWithKey": "Kamikaze"
-					}
-				],
-				"options": [
-					{
-						"name": "Inexperienced",
-						"addsPrefix": "Inex. ",
-						"points": 14,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Regular",
-						"addsPrefix": "Reg. ",
-						"points": 20,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Veteran",
-						"addsPrefix": "Vet. ",
-						"points": 26,
-						"requireChooseOneKey": "morale"
-					},
-					{
-						"name": "Wire Cutters",
-						"points": 1,
-						"perModel": true,
-						"special": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran","Inexperienced","Regular","Veteran","Inexperienced   ","Regular   ","Veteran   "]
-					}
-				],
-				"keywords": ["Fanatics","Infiltrator","Kamikaze","Tank Hunters"],
 				"periods": ["middlePeriod","latePeriod"],
 				"specialText": "Period: M|L\n 1 Soldier",
 				"equipment": ["Lunge Explosive"]
@@ -38101,6 +37823,13 @@
 						"chooseOneKey": "natRuCA"
 					},
 					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
+					},
+					{
 						"name": "For King and Country! (Airborne)",
 						"points": 1,
 						"perModel": true,
@@ -38333,6 +38062,13 @@
 						"localLimit": 2,
 						"availableIn": ["Great Britain"],
 						"unlockedByLocal": "For King and Country! (Commandos)"
+					},
+					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
 					},
 					{
 						"name": "Welbikes",
@@ -38627,7 +38363,14 @@
 						"availableIn": ["Great Britain"],
 						"unlockedByLocal": "For King and Country! (Commandos)"
 					},
-						{
+					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
+					},
+					{
 						"name": "Welbikes",
 						"points": 1,
 						"perModel": true,
@@ -38791,6 +38534,13 @@
 						"addsPrefix": "Vet. ",
 						"points": 32,
 						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
 					},
 					{
 						"name": "Additional Commandos SMGs",
@@ -44139,7 +43889,7 @@
 				"limits": [
 					{
 						"key": "Mortar",
-						"limit": 1,
+						"limit": 2,
 						"perParent": true
 					}
 				],
@@ -44790,7 +44540,7 @@
 				"limits": [
 					{
 						"key": "Mortar",
-						"limit": 1,
+						"limit": 2,
 						"perParent": true
 					}
 				],
@@ -45684,6 +45434,13 @@
 						]
 					},
 					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
+					},
+					{
 						"name": "Additional Commando SMGs",
 						"points": 3,
 						"increment": true,
@@ -45971,6 +45728,13 @@
 						"availableIn": ["Great Britain"],
 						"chooseOneKey": "natRuGB",
 						"unlockedByLocal": "For King and Country! (Airborne)"
+					},
+					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
 					},
 					{
 						"name": "Airborne",
@@ -46786,7 +46550,7 @@
 				"limits": [
 					{
 						"key": "Mortar",
-						"limit": 1,
+						"limit": 2,
 						"perParent": true
 					}
 				],
@@ -46980,7 +46744,7 @@
 				"limits": [
 					{
 						"key": "Mortar",
-						"limit": 1,
+						"limit": 2,
 						"perParent": true
 					}
 				],
@@ -47261,6 +47025,13 @@
 							"Canada"
 						],
 						"chooseOneKey": "natRuCA"
+					},
+					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
 					},
 					{
 						"name": "Defend the Fatherland! (Gebirgsjäger)",
@@ -49992,6 +49763,13 @@
 						"unlockedByLocal": ["Regular","Veteran"],
 						"availableIn": ["Denmark (GKZ)"],
 						"chooseOneKey": "natRuD-GKZ"
+					},
+					{
+						"name": "Desert Mounted Infantry",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"availableIn": ["East Africa Command"]
 					},
 					{
 						"name": "For King and Country! (Airborne)",
@@ -59622,7 +59400,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -59794,7 +59571,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -59923,7 +59699,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -60051,7 +59826,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -60178,7 +59952,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -60313,7 +60086,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -60665,7 +60437,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -60921,7 +60692,6 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
@@ -61228,14 +60998,13 @@
 					},
 					{
 						"name": "VB Launcher",
-						"campaign": true,
 						"points": 20,
 						"max": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"availableIn": [
 							"Vichy France",
-							"Vichy France"
+							"Third Republic French Army"
 						]
 					},
 					{
