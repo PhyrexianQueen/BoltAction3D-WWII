@@ -96123,6 +96123,181 @@
 				"equipment": ["Hull Mounted Light AT Gun"]
 			},
 			{
+				"name": "Sd.Kfz 251/10 Half-Track",
+				"factions": [],
+				"order": 1,
+				"availableIn": [
+					{
+						"all": [{ "in": "Company Platoon "	}, { "in": "Bulgaria" }]			
+					},
+					{
+						"all": [{ "in": "Rifle Platoon "	}, { "in": "Bulgaria" }]			
+					},
+					{
+						"all": [{ "in": "Recce Platoon "	}, { "in": "Bulgaria" }]			
+					},
+					{
+						"all": [{ "in": "Engineer Platoon "	}, { "in": "Bulgaria" }]			
+					},
+					{
+						"all": [{ "in": "Artillery Platoon "	}, { "in": "Bulgaria" }]			
+					},
+					{
+						"all": [{ "in": "Heavy Weapons Platoon "	}, { "in": "Bulgaria" }]			
+					},
+					{
+						"all": [{ "in": "Company Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Rifle Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Recce Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Engineer Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Artillery Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Heavy Weapons Platoon"	}, { "in": "Germany" }]			
+					},
+					{
+						"all": [{ "in": "Company Platoon "	}, { "in": "Hungary" }]			
+					},
+					{
+						"all": [{ "in": "Rifle Platoon "	}, { "in": "Hungary" }]			
+					},
+					{
+						"all": [{ "in": "Recce Platoon "	}, { "in": "Hungary" }]			
+					},
+					{
+						"all": [{ "in": "Engineer Platoon "	}, { "in": "Hungary" }]			
+					},
+					{
+						"all": [{ "in": "Artillery Platoon "	}, { "in": "Hungary" }]			
+					},
+					{
+						"all": [{ "in": "Heavy Weapons Platoon "	}, { "in": "Hungary" }]			
+					},
+					{
+						"all": [{ "in": "Company Platoon "	}, { "in": "Romania" }]			
+					},
+					{
+						"all": [{ "in": "Rifle Platoon "	}, { "in": "Romania" }]			
+					},
+					{
+						"all": [{ "in": "Recce Platoon "	}, { "in": "Romania" }]			
+					},
+					{
+						"all": [{ "in": "Engineer Platoon "	}, { "in": "Romania" }]			
+					},
+					{
+						"all": [{ "in": "Artillery Platoon "	}, { "in": "Romania" }]			
+					},
+					{
+						"all": [{ "in": "Heavy Weapons Platoon "	}, { "in": "Romania" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 15,
+				"requiredChildren": [
+					{
+						"elementPropertyName": "options",
+						"name": "Recce",
+						"in": [
+							[
+								"Recce Platoon"
+							],
+							[
+								"Recce Platoon "
+							]
+						],
+						"points": 10
+					},
+					{
+						"elementPropertyName": "options",
+						"name": "Axis Support",
+						"in": [
+							[
+								"Company Platoon "
+							],
+							[
+								"Rifle Platoon "
+							],
+							[
+								"Recce Platoon "
+							],
+							[
+								"Engineer Platoon "
+							],
+							[
+								"Artillery Platoon "
+							],
+							[
+								"Heavy Weapons Platoon "
+							]
+						],
+						"points": 0,
+						"limit": 1
+					}
+				],
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 82,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 103,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 124,
+						"availableIn":[
+							"Germany"
+						],
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Rear Facing Pintle Mounted German MMG",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10
+					},
+					{
+						"name": "Recce",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10,
+						"availableIn":[
+							"Recce Platoon",
+							"Recce Platoon "
+						]
+					},
+					{
+						"name": "Axis Support",
+						"points": 0,
+						"limit": 1,
+						"availableIn":[
+							"Bulgaria",
+							"Hungary",
+							"Romania"
+						],
+						"requireChooseOneKey": "AS"
+					}
+				],
+				"keywords": ["Transport","Tow","Open Topped","Command Vehicle"],
+				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
+				"specialText": "Period: E|M|L\n Damage Value: 7+\n Transport: 8\n Tow: L/M/H AT Gun, L/M Howitzer, L/H AA Gun\n Half-Track Vehicle",
+				"equipment": ["Hull Mounted Light AT Gun"]
+			},
+			{
 				"name": "Sd.Kfz 3 & 6 & 10 Half-Track",
 				"factions": [],
 				"order": 1,
@@ -112747,6 +112922,56 @@
 				"keywords": ["Transport","Tow","Open Topped"],
 				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
 				"specialText": "Period: E|M|L\n Damage Value: 7+\n Transport: 12\n Tow: L/M/H AT Gun, L/M Howitzer, L/H AA Gun\n Half-Track Vehicle",
+				"equipment": ["Hull Mounted Light AT Gun","Command Vehicle"]
+			},
+			{
+				"name": "Sd.Kfz 251/10 Half-Track ",
+				"validationKeys": ["TotalVehicle","CommandVehicle"],
+				"factions": [],
+				"limits": [
+					{
+						"key": "Command Vehicle",
+						"limit": 1,
+						"perParent": true
+					}
+				],
+				"order": 1,
+				"availableIn": [
+				{
+						"all": [{ "in": "Armored Platoon"	}, { "in": "Germany" }]			
+					}
+				],
+				"points": 0,
+				"models": 1,
+				"sortPriority": 8,
+				"options": [
+					{
+						"name": "Inexperienced",
+						"addsPrefix": "Inex. ",
+						"points": 82,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Regular",
+						"addsPrefix": "Reg. ",
+						"points": 103,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Veteran",
+						"addsPrefix": "Vet. ",
+						"points": 124,
+						"requireChooseOneKey": "morale"
+					},
+					{
+						"name": "Rear Facing Pintle Mounted German MMG",
+						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"points": 10
+					}
+				],
+				"keywords": ["Transport","Tow","Open Topped"],
+				"periods": ["earlyPeriod","middlePeriod","latePeriod"],
+				"specialText": "Period: E|M|L\n Damage Value: 7+\n Transport: 8\n Tow: L/M/H AT Gun, L/M Howitzer, L/H AA Gun\n Half-Track Vehicle",
 				"equipment": ["Hull Mounted Light AT Gun","Command Vehicle"]
 			},
 			{
