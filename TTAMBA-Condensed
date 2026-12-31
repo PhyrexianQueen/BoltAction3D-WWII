@@ -12170,7 +12170,9 @@
 							["Rifle Platoon", "Italian National Republican Army"],
 							["Engineer Platoon", "Italian National Republican Army"],
 							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"]
+							["Engineer Platoon", "Soviet Union"],
+							["Rifle Platoon", "Japan"],
+							["Engineer Platoon", "Japan"]
 						]
 					},
 					{
@@ -12194,7 +12196,8 @@
 							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
 							["Recce Platoon", "Italian Co-Belligerent Army"],
 							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"]
+							["Recce Platoon", "Soviet Union"],
+							["Recce Platoon", "Japan"]
 						]
 					},
 					{
@@ -12216,8 +12219,6 @@
 							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
 							["Rifle Platoon", "Denmark (GKZ)"],
 							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"],
 							["Rifle Platoon", "United States of America"],
 							["Engineer Platoon", "United States of America"]
 						]
@@ -12239,7 +12240,6 @@
 						"availableIn": [
 							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
 							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Japan"],
 							["Recce Platoon", "United States of America"]
 						]
 					},
@@ -18958,6 +18958,7 @@
 					},
 					{
 						"name": "Horses",
+						"key": "horsesHQ",
 						"points": 3,
 						"perModel": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -18986,11 +18987,14 @@
 							["Rifle Platoon", "Soviet Union"],
 							["Engineer Platoon", "Soviet Union"],
 							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
+							["Engineer Platoon", "United States of America"],
+							["Rifle Platoon", "Japan"],
+							["Engineer Platoon", "Japan"]
 						]
 					},
 					{
 						"name": "Horses",
+						"key": "horsesHQ",
 						"points": 3,
 						"perModel": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -19011,6 +19015,7 @@
 							["Recce Platoon", "Italian Co-Belligerent Army"],
 							["Recce Platoon", "Italian National Republican Army"],
 							["Recce Platoon", "Soviet Union"],
+							["Recce Platoon", "Japan"],
 							["Recce Platoon", "United States of America"]
 						]
 					},
@@ -19032,9 +19037,7 @@
 							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
 							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
 							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"]
+							["Engineer Platoon", "Denmark (GKZ)"]
 						]
 					},
 					{
@@ -42871,7 +42874,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -43052,7 +43055,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -72895,7 +72898,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -73035,7 +73038,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -73170,7 +73173,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -73646,7 +73649,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -73765,7 +73768,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -73942,7 +73945,7 @@
 					},
 					{
 						"name": "NCO Shin Gunto Sword and SMG",
-						"points": 5,
+						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
