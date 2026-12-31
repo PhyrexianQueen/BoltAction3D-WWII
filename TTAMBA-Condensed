@@ -137,10 +137,11 @@
 "limits": [],
 "counts": [],
 "calculations": [
-	{
-		"label": "Order Dice",
-		"properties": ["order"]
-	}
+    {
+        "label": "Order Dice",
+        "properties": ["order"],
+        "textViewLabel": "order dice"
+    }
 ],
 "additionalPrint": [],
 "elements": [
@@ -10673,206 +10674,113 @@
 						"name": "Bicycles",
 						"points": 1,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Horses"],
+						"availableIn": [
+							["Company Platoon", "Czechoslovak Republic (GKZ)"],
+							["Company Platoon", "Denmark (GKZ)"],
+							["Company Platoon", "Germany"],
+							["Company Platoon", "Japan"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "bicyclesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "bicyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"]
-						]
-					},
-					{
-						"name": "Bicycles",
-						"points": 1,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "bicyclesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Japan"]
 						]
 					},
 					{
 						"name": "Horses",
 						"points": 3,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Bicycles"],
+						"availableIn": [
+							["Company Platoon", "Czechoslovak Republic (GKZ)"],
+							["Company Platoon", "Denmark (GKZ)"],
+							["Company Platoon", "Germany"],
+							["Company Platoon", "Royal Italian Army (Regio Esercito)"],
+							["Company Platoon", "Italian Co-Belligerent Army"],
+							["Company Platoon", "Italian National Republican Army"],
+							["Company Platoon", "Japan"],
+							["Company Platoon", "Soviet Union"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "horsesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "horsesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Engineer Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Rifle Platoon", "Italian Co-Belligerent Army"],
-							["Engineer Platoon", "Italian Co-Belligerent Army"],
-							["Rifle Platoon", "Italian National Republican Army"],
-							["Engineer Platoon", "Italian National Republican Army"],
-							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 3,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Recce Platoon", "Italian Co-Belligerent Army"],
-							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"],
-							["Recce Platoon", "United States of America"]
 						]
 					},
 					{
 						"name": "Horses",
 						"points": 2,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Bicycles"],
+						"availableIn": [
+							["Company Platoon", "United States of America"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "horsesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "horsesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 2,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Japan"],
-							["Recce Platoon", "United States of America"]
 						]
 					},
 					{
 						"name": "Motorcycles",
 						"points": 5,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "motorcyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Horses", "Bicycles"],
 						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Engineer Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Rifle Platoon", "Italian Co-Belligerent Army"],
-							["Engineer Platoon", "Italian Co-Belligerent Army"],
-							["Rifle Platoon", "Italian National Republican Army"],
-							["Engineer Platoon", "Italian National Republican Army"],
-							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
-						]
-					},
-					{
-						"name": "Motorcycles",
-						"points": 5,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+							["Company Platoon", "Czechoslovak Republic (GKZ)"],
+							["Company Platoon", "Denmark (GKZ)"],
+							["Company Platoon", "Germany"],
+							["Company Platoon", "Royal Italian Army (Regio Esercito)"],
+							["Company Platoon", "Italian Co-Belligerent Army"],
+							["Company Platoon", "Italian National Republican Army"],
+							["Company Platoon", "United States of America"],
+							["Company Platoon", "Soviet Union"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "motorcyclesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "motorcyclesHQ",
 								"quantity": 1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Recce Platoon", "Italian Co-Belligerent Army"],
-							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"],
-							["Recce Platoon", "United States of America"]
 						]
 					},
 					{
@@ -12100,205 +12008,113 @@
 						"name": "Bicycles",
 						"points": 1,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Horses"],
+						"availableIn": [
+							["Company Platoon", "Czechoslovak Republic (GKZ)"],
+							["Company Platoon", "Denmark (GKZ)"],
+							["Company Platoon", "Germany"],
+							["Company Platoon", "Japan"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "bicyclesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "bicyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"]
-						]
-					},
-					{
-						"name": "Bicycles",
-						"points": 1,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "bicyclesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Japan"]
 						]
 					},
 					{
 						"name": "Horses",
 						"points": 3,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Bicycles"],
+						"availableIn": [
+							["Company Platoon", "Czechoslovak Republic (GKZ)"],
+							["Company Platoon", "Denmark (GKZ)"],
+							["Company Platoon", "Germany"],
+							["Company Platoon", "Royal Italian Army (Regio Esercito)"],
+							["Company Platoon", "Italian Co-Belligerent Army"],
+							["Company Platoon", "Italian National Republican Army"],
+							["Company Platoon", "Japan"],
+							["Company Platoon", "Soviet Union"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "horsesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "horsesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Engineer Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Rifle Platoon", "Italian Co-Belligerent Army"],
-							["Engineer Platoon", "Italian Co-Belligerent Army"],
-							["Rifle Platoon", "Italian National Republican Army"],
-							["Engineer Platoon", "Italian National Republican Army"],
-							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 3,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Recce Platoon", "Italian Co-Belligerent Army"],
-							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"],
-							["Recce Platoon", "Japan"]
 						]
 					},
 					{
 						"name": "Horses",
 						"points": 2,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Bicycles"],
+						"availableIn": [
+							["Company Platoon", "United States of America"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "horsesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "horsesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 2,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "United States of America"]
 						]
 					},
 					{
 						"name": "Motorcycles",
 						"points": 5,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "motorcyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Horses", "Bicycles"],
 						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Engineer Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Rifle Platoon", "Italian Co-Belligerent Army"],
-							["Engineer Platoon", "Italian Co-Belligerent Army"],
-							["Rifle Platoon", "Italian National Republican Army"],
-							["Engineer Platoon", "Italian National Republican Army"],
-							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
-						]
-					},
-					{
-						"name": "Motorcycles",
-						"points": 5,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+							["Company Platoon", "Czechoslovak Republic (GKZ)"],
+							["Company Platoon", "Denmark (GKZ)"],
+							["Company Platoon", "Germany"],
+							["Company Platoon", "Royal Italian Army (Regio Esercito)"],
+							["Company Platoon", "Italian Co-Belligerent Army"],
+							["Company Platoon", "Italian National Republican Army"],
+							["Company Platoon", "United States of America"],
+							["Company Platoon", "Soviet Union"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "motorcyclesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "motorcyclesHQ",
 								"quantity": 1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Recce Platoon", "Italian Co-Belligerent Army"],
-							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"],
-							["Recce Platoon", "United States of America"]
 						]
 					},
 					{
@@ -12872,132 +12688,81 @@
 						]
 					},
 					{
-						"name": "Motorcycles",
-						"points": 5,
+						"name": "Bicycles",
+						"points": 1,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "motorcyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Horses"],
 						"availableIn": [
-							["Rifle Platoon", "Vichy France"],
-							["Engineer Platoon", "Vichy France"],
-							["Rifle Platoon", "Free France"],
-							["Engineer Platoon", "Vichy France"],
-							["Rifle Platoon", "Third Republic French Army"],
-							["Engineer Platoon", "Third Republic French Army"]
+							["Company Platoon", "Third Republic French Army"],
+							["Company Platoon", "Free France"],
+							["Company Platoon", "Vichy France"]
+						],
+						"unlockedByKey": [
+    						{
+								"key": "bicyclesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
+							{
+								"key": "bicyclesHQ",
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
+							}
+						]
+					},
+					{
+						"name": "Horses",
+						"points": 3,
+						"perModel": true,
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Motorcycles", "Bicycles"],
+						"availableIn": [
+							["Company Platoon", "Third Republic French Army"],
+							["Company Platoon", "Free France"],
+							["Company Platoon", "Vichy France"]
+						],
+						"unlockedByKey": [
+    						{
+								"key": "horsesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
+							{
+								"key": "horsesHQ",
+								"quantity": 1,
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
+							}
 						]
 					},
 					{
 						"name": "Motorcycles",
 						"points": 5,
 						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
+						"unlockedByLocal": ["Inexperienced", "Regular", "Veteran"],
+						"unavailableWithLocal": ["Horses", "Bicycles"],
+						"availableIn": [
+							["Company Platoon", "Third Republic French Army"],
+							["Company Platoon", "Free France"],
+							["Company Platoon", "Vichy France"]
+						],
 						"unlockedByKey": [
+    						{
+								"key": "motorcyclesHQ", 
+								"quantity": 2, 
+								"scope": "army", 
+								"keyFoundIn": ["Rifle Platoon", "Engineer Platoon"]
+							},
 							{
 								"key": "motorcyclesHQ",
 								"quantity": 1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
+								"scope": "army",
+								"keyFoundIn": ["Recce Platoon"]
 							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Vichy France"],
-							["Recce Platoon", "Free France"],
-							["Recce Platoon", "Third Republic French Army"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 3,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Vichy France"],
-							["Engineer Platoon", "Vichy France"],
-							["Rifle Platoon", "Free France"],
-							["Engineer Platoon", "Vichy France"],
-							["Rifle Platoon", "Third Republic French Army"],
-							["Engineer Platoon", "Third Republic French Army"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 3,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Vichy France"],
-							["Recce Platoon", "Free France"],
-							["Recce Platoon", "Third Republic French Army"]
-						]
-					},
-					{
-						"name": "Bicycles",
-						"points": 1,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "bicyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Vichy France"],
-							["Engineer Platoon", "Vichy France"],
-							["Rifle Platoon", "Free France"],
-							["Engineer Platoon", "Vichy France"],
-							["Rifle Platoon", "Third Republic French Army"],
-							["Engineer Platoon", "Third Republic French Army"]
-						]
-					},
-					{
-						"name": "Bicycles",
-						"points": 1,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "bicyclesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Vichy France"],
-							["Recce Platoon", "Free France"],
-							["Recce Platoon", "Third Republic French Army"]
 						]
 					},
 					{
@@ -19120,205 +18885,6 @@
 						]
 					},
 					{
-						"name": "Bicycles",
-						"points": 1,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "bicyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"]
-						]
-					},
-					{
-						"name": "Bicycles",
-						"points": 1,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "bicyclesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Japan"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 3,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Engineer Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Rifle Platoon", "Italian Co-Belligerent Army"],
-							["Engineer Platoon", "Italian Co-Belligerent Army"],
-							["Rifle Platoon", "Italian National Republican Army"],
-							["Engineer Platoon", "Italian National Republican Army"],
-							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 3,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Recce Platoon", "Italian Co-Belligerent Army"],
-							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 2,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Horses"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Japan"],
-							["Engineer Platoon", "Japan"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
-						]
-					},
-					{
-						"name": "Horses",
-						"points": 2,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "horsesHQ",
-								"quantity":1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Motorcycles","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Japan"],
-							["Recce Platoon", "United States of America"]
-						]
-					},
-					{
-						"name": "Motorcycles",
-						"points": 5,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "motorcyclesHQ",
-								"quantity": 2,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
-						"availableIn": [
-							["Rifle Platoon", "Czechoslovak Republic (GKZ)"],
-							["Engineer Platoon", "Czechoslovak Republic (GKZ)"],
-							["Rifle Platoon", "Denmark (GKZ)"],
-							["Engineer Platoon", "Denmark (GKZ)"],
-							["Rifle Platoon", "Germany"],
-							["Engineer Platoon", "Germany"],
-							["Rifle Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Engineer Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Rifle Platoon", "Italian Co-Belligerent Army"],
-							["Engineer Platoon", "Italian Co-Belligerent Army"],
-							["Rifle Platoon", "Italian National Republican Army"],
-							["Engineer Platoon", "Italian National Republican Army"],
-							["Rifle Platoon", "Soviet Union"],
-							["Engineer Platoon", "Soviet Union"],
-							["Rifle Platoon", "United States of America"],
-							["Engineer Platoon", "United States of America"]
-						]
-					},
-					{
-						"name": "Motorcycles",
-						"points": 5,
-						"perModel": true,
-						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
-						"unlockedByKey": [
-							{
-								"key": "motorcyclesHQ",
-								"quantity": 1,
-								"scope": "ancestor",
-								"ancestor": { "propertyName": "platoons" }
-							}
-						],
-						"unavailableWithLocal": ["Horses","Bicycles"],
-						"availableIn": [
-							["Recce Platoon", "Czechoslovak Republic (GKZ)"],
-							["Recce Platoon", "Denmark (GKZ)"],
-							["Recce Platoon", "Germany"],
-							["Recce Platoon", "Royal Italian Army (Regio Esercito)"],
-							["Recce Platoon", "Italian Co-Belligerent Army"],
-							["Recce Platoon", "Italian National Republican Army"],
-							["Recce Platoon", "Soviet Union"],
-							["Recce Platoon", "United States of America"]
-						]
-					},
-					{
 						"name": "Yamato Damashii (Home Defence)",
 						"points": 0,
 						"perModel": true,
@@ -19336,14 +18902,14 @@
 					},
 					{
 						"name": "Yamato Damashii (SNLF)",
-						"points": 0,
+						"points": -5,
 						"unlockedByLocal": ["Inexperienced","Regular"],
 						"availableIn": ["Japan"],
 						"chooseOneKey": "natRuJa"
 					},
 					{
 						"name": "Yamato Damashii (SNLF) ",
-						"points": 0,
+						"points": -5,
 						"unlockedByLocal": ["Veteran"],
 						"availableIn": ["Japan"],
 						"chooseOneKey": "natRuJa"
@@ -63096,7 +62662,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
-						"max": 1,
+						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
 					},
@@ -63114,7 +62680,7 @@
 						"points": -1,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
-						"max": 1,
+						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
 					},
@@ -63204,7 +62770,7 @@
 						"points": 4,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
-						"max": 1,
+						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
 					},
@@ -63222,7 +62788,7 @@
 						"points": -1,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
-						"max": 1,
+						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
 					},
@@ -63239,7 +62805,7 @@
 						"points": 6,
 						"increment": true,
 						"unlockedByLocal": ["Veteran"],
-						"max": 1,
+						"max": "parentModels",
 						"maxKey": "gun",
 						"localLimit": 1
 					},
@@ -74123,7 +73689,7 @@
 						"name": "Additional Handlers",
 						"points": 15,
 						"increment": true,
-						"unlockedByLocal": ["Inexperienced"],
+						"unlockedByLocal": ["Veteran"],
 						"max": 3,
 						"addsModels": 1
 					},
