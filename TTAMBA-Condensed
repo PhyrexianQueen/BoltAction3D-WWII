@@ -40903,7 +40903,7 @@
 					},
 					{
 						"name": "Tough fighters",
-						"points": 2,
+						"points": 1,
 						"perModel": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
 					},
@@ -58993,7 +58993,7 @@
 				"availableIn": [
 					{
 						"all": [{ "in": "Rifle Platoon"	}, { "in": "Finland" }]			
-					},
+					},/
 					{
 						"all": [{ "in": "Recce Platoon"	}, { "in": "Finland" }]			
 					}
@@ -59086,7 +59086,7 @@
 					},
 					{
 						"name": "Tough fighters",
-						"points": 2,
+						"points": 1,
 						"perModel": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
 					},
@@ -59196,7 +59196,7 @@
 					},
 					{
 						"name": "Tough fighters",
-						"points": 2,
+						"points": 1,
 						"perModel": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
 					},
