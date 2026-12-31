@@ -217,7 +217,8 @@
 							"11": "Ground Attack / Bomber",
 							"14": "Fortification and Defenses",
                             "15": "Transports",
-							"16": "Captured Vehicles"
+							"16": "Captured Vehicles",
+							"17": "Captured Transports"
                         },
 						"children": [
 							{
@@ -4705,6 +4706,24 @@
 					},
 					{
 						"property": "NCO Shin Gunto Sword",
+						"quantity": 1
+					}
+				]
+			},
+			{
+				"name": "NCO Shin Gunto Sword with Rifle",
+				"special": "-",
+				"range": 12,
+				"shots": 1,
+				"pen": 0,
+				"specialRules": ["Tough Fighters"],
+				"adjustlocalQuantities": [
+					{
+						"key": "primary",
+						"quantity": -1
+					},
+					{
+						"property": "NCO Shin Gunto Sword with Rifle",
 						"quantity": 1
 					}
 				]
@@ -42861,7 +42880,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -43042,7 +43061,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -72885,7 +72904,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -73025,7 +73044,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -73141,7 +73160,7 @@
 					},
 					{
 						"name": "NCO SMG",
-						"points": 4,
+						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -73160,7 +73179,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -73168,7 +73187,7 @@
 					},
 					{
 						"name": "SMGs",
-						"points": 4,
+						"points": 3,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
 						"max": "parentModels",
@@ -73363,7 +73382,7 @@
 						"addsModels": 1
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"]
@@ -73467,7 +73486,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -73636,7 +73655,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -73755,7 +73774,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
@@ -73932,7 +73951,7 @@
 						"chooseOneKey": "NCO"
 					},
 					{
-						"name": "NCO Shin Gunto Sword",
+						"name": "NCO Shin Gunto Sword and Rifle",
 						"points": 1,
 						"increment": true,
 						"unlockedByLocal": ["Inexperienced","Regular","Veteran"],
